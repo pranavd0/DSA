@@ -3,13 +3,13 @@
   "problemUrl": "https://www.geeksforgeeks.org/problems/find-minimum-and-maximum-element-in-an-array4428/1",
   "platform": "GeeksforGeeks",
   "difficulty": "Easy",
-  "language": "Java",
+  "language": "C++",
   "runtime": "N/A",
   "memoryUsage": "N/A",
   "tags": [
     "NPCI",
     "Arrays"
   ],
-  "submissionId": "iq8j7z",
-  "submissionTimestamp": "2026-11-29T06:57:39.424Z"
+  "submissionId": "fsm0io",
+  "submissionTimestamp": "2026-11-29T07:19:01.763Z"
 }

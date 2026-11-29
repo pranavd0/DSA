@@ -1,13 +1,13 @@
 # Min and Max in Array
 
 - Platform: GeeksforGeeks
-- Language: Java
+- Language: C++
 - Difficulty: Easy
 - Topics: NPCI, Arrays
 - Runtime: N/A
 - Memory: N/A
 - Problem URL: https://www.geeksforgeeks.org/problems/find-minimum-and-maximum-element-in-an-array4428/1
-- Synced: 2026-11-29T06:57:39.424Z
+- Synced: 2026-11-29T07:19:01.763Z
 
 ## Problem Description
 
@@ -15,4 +15,4 @@
 
 ## Explanation
 
-This solution was accepted on GeeksforGeeks using Java. The detected topics are NPCI, Arrays. Review the synced source file for the implementation details.
+This solution was accepted on GeeksforGeeks using C++. The detected topics are NPCI, Arrays. Review the synced source file for the implementation details.
