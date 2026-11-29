@@ -3,16 +3,16 @@
 - Platform: GeeksforGeeks
 - Language: Java
 - Difficulty: Easy
-- Topics: Bloomberg, Facebook, TCS, Adobe, Google, Infosys, Arrays
+- Topics: Bloomberg, Facebook, TCS, Adobe, Google, Infosys, Capgemini, Morgan Stanley
 - Runtime: N/A
 - Memory: N/A
 - Problem URL: https://www.geeksforgeeks.org/problems/reverse-an-array/1
-- Synced: 2026-09-06T22:12:21.580Z
+- Synced: 2026-11-29T07:20:26.297Z
 
 ## Problem Description
 
-You are given an array of integers arr[]. You have to reverse the given array. Note: Modify the array in place. Examples: Input: arr = [1, 4, 3, 2, 6, 5] Output: [5, 6, 2, 3, 4, 1] Explanation: The elements of the array are [1, 4, 3, 2, 6, 5]. After reversing the array, the first element goes to the last position, the second element goes to the second last position and so on. Hence, the answer is [5, 6, 2, 3, 4, 1]. Input: arr = [4, 5, 2] Output: [2, 5, 4] Explanation: The elements of the array are [4, 5, 2]. The reversed array will be [2, 5, 4]. Input: arr = [1] Output: [1] Explanation: The array has only single element, hence the reversed array is same as the original.
+<p><span style="font-size: 14pt;">Given an array of integers <strong>arr[]</strong>, reverse the array in place.</span></p><p><span style="font-size: 14pt;"><strong>Examples:<br /></strong></span></p><pre><span style="font-size: 14pt;"><strong>Input: </strong>arr = [1, 4, 3, 2, 6, 5] <strong>Output: </strong>[5, 6, 2, 3, 4, 1]</span><br /><span style="font-size: 14pt;"><strong>Explanation: </strong>The elements of the array are [1, 4, 3, 2, 6, 5]. After reversing the array, the first element goes to the last position, the second element goes to the second last position and so on. Hence, the answer is [5, 6, 2, 3, 4, 1].</span></pre><pre><span style="font-size: 14pt;"><strong>Input</strong>: arr = [4, 5, 2] <strong>Output: </strong>[2, 5, 4]</span><br /><span style="font-size: 14pt;"><strong style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">Explanation: </strong>The elements of the array are [4, 5, 2]. The reversed array will be [2, 5, 4].<br /></span></pre><pre><span style="font-size: 14pt;"><strong>Input</strong>: arr = [1] <strong>Output: </strong>[1]</span><br /><span style="font-size: 14pt;"><strong style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">Explanation: </strong>The array has only single element, hence the reversed array is same as the original.</span></pre>
 
 ## Explanation
 
-This solution was accepted on GeeksforGeeks using Java. Review the synced source file for implementation details.
+This solution was accepted on GeeksforGeeks using Java. The detected topics are Bloomberg, Facebook, TCS, Adobe, Google, Infosys, Capgemini, Morgan Stanley. Review the synced source file for the implementation details.
