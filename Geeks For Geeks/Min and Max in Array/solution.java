@@ -5,9 +5,9 @@
  * Language: Java
  * Difficulty: Easy
  * Topics: NPCI, Arrays
- * Runtime: 0.14 s
+ * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-09-07T00:39:28.716Z
+ * Synced: 2026-11-29T06:57:39.424Z
  */
 
 class Solution {
