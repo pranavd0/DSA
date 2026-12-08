@@ -1,0 +1,15 @@
+{
+  "problemTitle": "Delete Alternate Nodes",
+  "problemUrl": "https://www.geeksforgeeks.org/problems/delete-alternate-nodes/1",
+  "platform": "GeeksforGeeks",
+  "difficulty": "Easy",
+  "language": "C++",
+  "runtime": "0.04 s",
+  "memoryUsage": "N/A",
+  "tags": [
+    "Morgan Stanley",
+    "Linked List"
+  ],
+  "submissionId": "tts4lv",
+  "submissionTimestamp": "2026-12-08T05:16:07.965Z"
+}
