@@ -1,0 +1,14 @@
+{
+  "problemTitle": "Remove duplicates from a sorted DLL",
+  "problemUrl": "https://www.geeksforgeeks.org/problems/remove-duplicates-from-a-sorted-doubly-linked-list/1",
+  "platform": "GeeksforGeeks",
+  "difficulty": "Easy",
+  "language": "C++",
+  "runtime": "0.11 s",
+  "memoryUsage": "N/A",
+  "tags": [
+    "Linked List"
+  ],
+  "submissionId": "h3ehc8",
+  "submissionTimestamp": "2026-12-08T05:04:39.453Z"
+}
