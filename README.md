@@ -20,12 +20,12 @@
   <tbody>
     <tr>
       <td><b>🎯 Apna College Sheet</b></td>
-      <td align="center"><code>51</code></td>
+      <td align="center"><code>52</code></td>
       <td align="center"><code>375</code></td>
-      <td><code>██░░░░░░░░░░░░░░░░</code> <b>13.6%</b></td>
+      <td><code>██░░░░░░░░░░░░░░░░</code> <b>13.9%</b></td>
       <td rowspan="3" align="center" valign="middle">
         <a href="#-topic-summary">
-          <img src=".github/assets/total_solved_153.svg" alt="Total Solved: 153 Problems" width="165" />
+          <img src=".github/assets/total_solved_154.svg" alt="Total Solved: 154 Problems" width="165" />
         </a>
       </td>
     </tr>
@@ -37,7 +37,7 @@
     </tr>
     <tr>
       <td><b>🔥 Total Solved in Repo</b></td>
-      <td align="center"><code>153</code></td>
+      <td align="center"><code>154</code></td>
       <td align="center">-</td>
       <td><b>All Platforms</b></td>
     </tr>
@@ -55,7 +55,7 @@
 | **2D Arrays** | `3` | `10` | `████░░░░░░░░░░░` 30.0% | [View](#2d-arrays) |
 | **Searching & Sorting** | `2` | `23` | `█░░░░░░░░░░░░░░` 8.7% | [View](#searching-sorting) |
 | **Backtracking** | `0` | `21` | `░░░░░░░░░░░░░░░` 0.0% | [View](#backtracking) |
-| **Linked List** | `10` | `26` | `██████░░░░░░░░░` 38.5% | [View](#linked-list) |
+| **Linked List** | `11` | `26` | `██████░░░░░░░░░` 42.3% | [View](#linked-list) |
 | **Stacks & Queues** | `1` | `27` | `█░░░░░░░░░░░░░░` 3.7% | [View](#stacks-queues) |
 | **Greedy** | `0` | `22` | `░░░░░░░░░░░░░░░` 0.0% | [View](#greedy) |
 | **Binary Trees** | `0` | `33` | `░░░░░░░░░░░░░░░` 0.0% | [View](#binary-trees) |
@@ -340,7 +340,7 @@
 </details>
 
 <details id="linked-list">
-<summary><h3>📁 Linked List — 10/26 Solved (38.5%)</h3></summary>
+<summary><h3>📁 Linked List — 11/26 Solved (42.3%)</h3></summary>
 
 | Status | # | Problem | Companies | Notes / Remarks | Solution |
 | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -357,7 +357,7 @@
 | ⬜ | 113 | [Write a Function to get the Intersection Point of two Linked Lists](https://www.geeksforgeeks.org/write-a-function-to-get-the-intersection-point-of-two-linked-lists/) | Amazon | - | - |
 | ⬜ | 114 | [Flatten a linked list with next and child pointers](https://www.geeksforgeeks.org/flatten-a-linked-list-with-next-and-child-pointers/) | Google | - | - |
 | ⬜ | 115 | [Linked list in zig-zag fashion](https://www.geeksforgeeks.org/linked-list-in-zig-zag-fashion/) | Micorsoft | - | - |
-| ⬜ | 116 | [Reverse a doubly linked list](https://practice.geeksforgeeks.org/problems/reverse-a-doubly-linked-list/1) | Walmart | - | - |
+| ✅ | 116 | [Reverse a doubly linked list](https://practice.geeksforgeeks.org/problems/reverse-a-doubly-linked-list/1) | Walmart | - | [GFG](Geeks%20For%20Geeks/Reverse%20a%20Doubly%20Linked%20List) |
 | ⬜ | 117 | [Delete nodes which have a greater value on right side](https://www.geeksforgeeks.org/delete-nodes-which-have-a-greater-value-on-right-side/) | Amazon | - | - |
 | ⬜ | 118 | [Segregate even and odd Elements in a Linked List](https://www.geeksforgeeks.org/segregate-even-and-odd-elements-in-a-linked-list/) | Walmart | - | - |
 | ⬜ | 119 | [Point to next higher value node in a linked list with an Arbitrary Pointer](https://www.geeksforgeeks.org/point-to-next-higher-value-node-in-a-linked-list-with-an-arbitrary-pointer/) | GeekyAnts | - | - |
