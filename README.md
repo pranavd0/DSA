@@ -20,12 +20,12 @@
   <tbody>
     <tr>
       <td><b>🎯 Apna College Sheet</b></td>
-      <td align="center"><code>52</code></td>
+      <td align="center"><code>53</code></td>
       <td align="center"><code>375</code></td>
-      <td><code>██░░░░░░░░░░░░░░░░</code> <b>13.9%</b></td>
+      <td><code>███░░░░░░░░░░░░░░░</code> <b>14.1%</b></td>
       <td rowspan="3" align="center" valign="middle">
         <a href="#-topic-summary">
-          <img src=".github/assets/total_solved_163.svg" alt="Total Solved: 163 Problems" width="165" />
+          <img src=".github/assets/total_solved_164.svg" alt="Total Solved: 164 Problems" width="165" />
         </a>
       </td>
     </tr>
@@ -37,7 +37,7 @@
     </tr>
     <tr>
       <td><b>🔥 Total Solved in Repo</b></td>
-      <td align="center"><code>163</code></td>
+      <td align="center"><code>164</code></td>
       <td align="center">-</td>
       <td><b>All Platforms</b></td>
     </tr>
@@ -55,7 +55,7 @@
 | **2D Arrays** | `3` | `10` | `████░░░░░░░░░░░` 30.0% | [View](#2d-arrays) |
 | **Searching & Sorting** | `2` | `23` | `█░░░░░░░░░░░░░░` 8.7% | [View](#searching-sorting) |
 | **Backtracking** | `0` | `21` | `░░░░░░░░░░░░░░░` 0.0% | [View](#backtracking) |
-| **Linked List** | `11` | `26` | `██████░░░░░░░░░` 42.3% | [View](#linked-list) |
+| **Linked List** | `12` | `26` | `███████░░░░░░░░` 46.2% | [View](#linked-list) |
 | **Stacks & Queues** | `1` | `27` | `█░░░░░░░░░░░░░░` 3.7% | [View](#stacks-queues) |
 | **Greedy** | `0` | `22` | `░░░░░░░░░░░░░░░` 0.0% | [View](#greedy) |
 | **Binary Trees** | `0` | `33` | `░░░░░░░░░░░░░░░` 0.0% | [View](#binary-trees) |
@@ -349,7 +349,7 @@
 </details>
 
 <details id="linked-list">
-<summary><h3>📁 Linked List — 11/26 Solved (42.3%)</h3></summary>
+<summary><h3>📁 Linked List — 12/26 Solved (46.2%)</h3></summary>
 
 | Status | # | Problem | Companies | Notes / Remarks | Solution |
 | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -365,7 +365,7 @@
 | ✅ | 112 | [Detect and remove loop in a linked list](https://www.geeksforgeeks.org/detect-and-remove-loop-in-a-linked-list/) | Accolite Amazon D-E-Shaw Hike Lybrate Mahindra Comviva MakeMyTrip MAQ Software OYO Rooms Paytm Qualcomm Samsung SAP Labs Snapdeal Veritas VMWare Walmart Adobe | - | [LeetCode](leetcode/142-linked-list-cycle-ii) |
 | ⬜ | 113 | [Write a Function to get the Intersection Point of two Linked Lists](https://www.geeksforgeeks.org/write-a-function-to-get-the-intersection-point-of-two-linked-lists/) | Amazon | - | - |
 | ⬜ | 114 | [Flatten a linked list with next and child pointers](https://www.geeksforgeeks.org/flatten-a-linked-list-with-next-and-child-pointers/) | Google | - | - |
-| ⬜ | 115 | [Linked list in zig-zag fashion](https://www.geeksforgeeks.org/linked-list-in-zig-zag-fashion/) | Micorsoft | - | - |
+| ✅ | 115 | [Linked list in zig-zag fashion](https://www.geeksforgeeks.org/linked-list-in-zig-zag-fashion/) | Micorsoft | - | [GFG](Geeks%20For%20Geeks/Linked%20List%20in%20Zig-Zag%20fashion) |
 | ✅ | 116 | [Reverse a doubly linked list](https://practice.geeksforgeeks.org/problems/reverse-a-doubly-linked-list/1) | Walmart | - | [GFG](Geeks%20For%20Geeks/Reverse%20a%20Doubly%20Linked%20List) |
 | ⬜ | 117 | [Delete nodes which have a greater value on right side](https://www.geeksforgeeks.org/delete-nodes-which-have-a-greater-value-on-right-side/) | Amazon | - | - |
 | ⬜ | 118 | [Segregate even and odd Elements in a Linked List](https://www.geeksforgeeks.org/segregate-even-and-odd-elements-in-a-linked-list/) | Walmart | - | - |
