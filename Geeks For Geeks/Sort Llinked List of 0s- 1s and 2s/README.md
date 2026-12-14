@@ -1,13 +1,13 @@
 # Sort Llinked List of 0s, 1s and 2s
 
 - Platform: GeeksforGeeks
-- Language: Java
+- Language: C++
 - Difficulty: Medium
 - Topics: Amazon, Microsoft, MakeMyTrip, NPCI, Linked List
-- Runtime: 1.85 s
+- Runtime: N/A
 - Memory: N/A
 - Problem URL: https://www.geeksforgeeks.org/problems/given-a-linked-list-of-0s-1s-and-2s-sort-it/1
-- Synced: 2026-12-14T07:04:29.165Z
+- Synced: 2026-12-14T07:41:47.454Z
 
 ## Problem Description
 
@@ -15,4 +15,4 @@
 
 ## Explanation
 
-This solution was accepted on GeeksforGeeks using Java. The detected topics are Amazon, Microsoft, MakeMyTrip, NPCI, Linked List. Review the synced source file for the implementation details.
+This solution was accepted on GeeksforGeeks using C++. The detected topics are Amazon, Microsoft, MakeMyTrip, NPCI, Linked List. Review the synced source file for the implementation details.

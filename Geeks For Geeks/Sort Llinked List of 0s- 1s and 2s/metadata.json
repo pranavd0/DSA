@@ -3,8 +3,8 @@
   "problemUrl": "https://www.geeksforgeeks.org/problems/given-a-linked-list-of-0s-1s-and-2s-sort-it/1",
   "platform": "GeeksforGeeks",
   "difficulty": "Medium",
-  "language": "Java",
-  "runtime": "1.85 s",
+  "language": "C++",
+  "runtime": "N/A",
   "memoryUsage": "N/A",
   "tags": [
     "Amazon",
@@ -13,6 +13,6 @@
     "NPCI",
     "Linked List"
   ],
-  "submissionId": "dhnvwl",
-  "submissionTimestamp": "2026-12-14T07:04:29.165Z"
+  "submissionId": "4ax7ml",
+  "submissionTimestamp": "2026-12-14T07:41:47.454Z"
 }
