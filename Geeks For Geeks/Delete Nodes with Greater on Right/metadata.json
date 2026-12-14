@@ -1,0 +1,15 @@
+{
+  "problemTitle": "Delete Nodes with Greater on Right",
+  "problemUrl": "https://www.geeksforgeeks.org/problems/delete-nodes-having-greater-value-on-right/1",
+  "platform": "GeeksforGeeks",
+  "difficulty": "Medium",
+  "language": "Java",
+  "runtime": "0.26 s",
+  "memoryUsage": "N/A",
+  "tags": [
+    "Amazon",
+    "Linked List"
+  ],
+  "submissionId": "dmvkr",
+  "submissionTimestamp": "2026-12-14T08:28:26.706Z"
+}
