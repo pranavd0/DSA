@@ -97,7 +97,9 @@ def scan_solved_problems():
                         c = f.read(2048)
                         tm = re.search(r">([^<]+)</a>", c)
                         if tm:
-                            title = tm.group(1).strip()
+                            cand_title = tm.group(1).strip()
+                            if cand_title and not cand_title.isdigit():
+                                title = cand_title
                         dm = re.search(r"Difficulty-([A-Za-z]+)", c)
                         if not dm:
                             dm = re.search(r"alt=['\"]Difficulty:\s*([A-Za-z]+)['\"]", c)
@@ -308,7 +310,7 @@ def main():
 
     # Additional Solved Questions
     extra_solved = [s for s in solved_items if s["path"] not in used_solved_paths]
-    total_all_solved = total_solved + len(extra_solved)
+    total_all_solved = len(solved_items)
 
     # Group by Topic
     topics = {}

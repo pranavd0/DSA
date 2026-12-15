@@ -20,24 +20,24 @@
   <tbody>
     <tr>
       <td><b>🎯 Apna College Sheet</b></td>
-      <td align="center"><code>53</code></td>
+      <td align="center"><code>60</code></td>
       <td align="center"><code>375</code></td>
-      <td><code>███░░░░░░░░░░░░░░░</code> <b>14.1%</b></td>
+      <td><code>███░░░░░░░░░░░░░░░</code> <b>16.0%</b></td>
       <td rowspan="3" align="center" valign="middle">
         <a href="#-topic-summary">
-          <img src=".github/assets/total_solved_164.svg" alt="Total Solved: 164 Problems" width="165" />
+          <img src=".github/assets/total_solved_163.svg" alt="Total Solved: 163 Problems" width="165" />
         </a>
       </td>
     </tr>
     <tr>
       <td><b>🌟 Outside Sheet Problems</b></td>
-      <td align="center"><code>111</code></td>
+      <td align="center"><code>105</code></td>
       <td align="center">-</td>
       <td><code>██████████████████</code> <b>Tracked</b></td>
     </tr>
     <tr>
       <td><b>🔥 Total Solved in Repo</b></td>
-      <td align="center"><code>164</code></td>
+      <td align="center"><code>163</code></td>
       <td align="center">-</td>
       <td><b>All Platforms</b></td>
     </tr>
@@ -53,14 +53,14 @@
 | **Arrays** | `16` | `26` | `█████████░░░░░░` 61.5% | [View](#arrays) |
 | **Strings** | `10` | `22` | `███████░░░░░░░░` 45.5% | [View](#strings) |
 | **2D Arrays** | `3` | `10` | `████░░░░░░░░░░░` 30.0% | [View](#2d-arrays) |
-| **Searching & Sorting** | `2` | `23` | `█░░░░░░░░░░░░░░` 8.7% | [View](#searching-sorting) |
+| **Searching & Sorting** | `4` | `23` | `███░░░░░░░░░░░░` 17.4% | [View](#searching-sorting) |
 | **Backtracking** | `0` | `21` | `░░░░░░░░░░░░░░░` 0.0% | [View](#backtracking) |
-| **Linked List** | `12` | `26` | `███████░░░░░░░░` 46.2% | [View](#linked-list) |
+| **Linked List** | `15` | `26` | `█████████░░░░░░` 57.7% | [View](#linked-list) |
 | **Stacks & Queues** | `1` | `27` | `█░░░░░░░░░░░░░░` 3.7% | [View](#stacks-queues) |
 | **Greedy** | `0` | `22` | `░░░░░░░░░░░░░░░` 0.0% | [View](#greedy) |
 | **Binary Trees** | `0` | `33` | `░░░░░░░░░░░░░░░` 0.0% | [View](#binary-trees) |
 | **Binary Search Trees** | `0` | `21` | `░░░░░░░░░░░░░░░` 0.0% | [View](#binary-search-trees) |
-| **Heaps & Hashing** | `4` | `28` | `██░░░░░░░░░░░░░` 14.3% | [View](#heaps-hashing) |
+| **Heaps & Hashing** | `6` | `28` | `███░░░░░░░░░░░░` 21.4% | [View](#heaps-hashing) |
 | **Graphs** | `0` | `40` | `░░░░░░░░░░░░░░░` 0.0% | [View](#graphs) |
 | **Tries** | `0` | `6` | `░░░░░░░░░░░░░░░` 0.0% | [View](#tries) |
 | **Dynamic Programming** | `3` | `54` | `█░░░░░░░░░░░░░░` 5.6% | [View](#dynamic-programming) |
@@ -70,9 +70,9 @@
 ---
 
 <details id="additional-solved">
-<summary><h3>🌟 Outside Sheet Problems (111 Extra Solved)</h3></summary>
+<summary><h3>🌟 Outside Sheet Problems (105 Extra Solved)</h3></summary>
 
-> Additional 111 Problems Solved on LeetCode/GFG outside the Apna College sheet.
+> Additional 105 Problems Solved on LeetCode/GFG outside the Apna College sheet.
 
 | # | Platform | Problem | &nbsp;Difficulty&nbsp; | Solution |
 | :---: | :---: | :--- | :---: | :--- |
@@ -99,7 +99,7 @@
 | 21 | **LeetCode** | [Minimum Difference Between Highest and Lowest of K Scores](https://leetcode.com/problems/minimum-difference-between-highest-and-lowest-of-k-scores/) | 🟢&nbsp;Easy | [Solution](leetcode/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | 22 | **LeetCode** | [Happy Number](https://leetcode.com/problems/happy-number/) | 🟢&nbsp;Easy | [Solution](leetcode/202-happy-number) |
 | 23 | **LeetCode** | [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | 🟢&nbsp;Easy | [Solution](leetcode/203-remove-linked-list-elements) |
-| 24 | **LeetCode** | [2](https://leetcode.com/problems/count-primes/) | 🟡&nbsp;Medium | [Solution](leetcode/204-count-primes) |
+| 24 | **LeetCode** | [Count Primes](https://leetcode.com/problems/count-primes/) | 🟡&nbsp;Medium | [Solution](leetcode/204-count-primes) |
 | 25 | **LeetCode** | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | 🟡&nbsp;Medium | [Solution](leetcode/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | 26 | **LeetCode** | [Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | 🟢&nbsp;Easy | [Solution](leetcode/2124-check-if-all-as-appears-before-all-bs) |
 | 27 | **LeetCode** | [Count Elements With Strictly Smaller and Greater Elements](https://leetcode.com/problems/count-elements-with-strictly-smaller-and-greater-elements/) | 🟢&nbsp;Easy | [Solution](leetcode/2148-count-elements-with-strictly-smaller-and-greater-elements) |
@@ -131,62 +131,56 @@
 | 53 | **LeetCode** | [Shortest Path With At Most K Consecutive Identical Characters](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/) | 🟡&nbsp;Medium | [Solution](leetcode/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | 54 | **LeetCode** | [Count Commas in Range](https://leetcode.com/problems/count-commas-in-range/) | 🟢&nbsp;Easy | [Solution](leetcode/4245-count-commas-in-range) |
 | 55 | **LeetCode** | [Count Commas in Range II](https://leetcode.com/problems/count-commas-in-range-ii/) | 🟡&nbsp;Medium | [Solution](leetcode/4248-count-commas-in-range-ii) |
-| 56 | **LeetCode** | [Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/) | 🟡&nbsp;Medium | [Solution](leetcode/442-find-all-duplicates-in-an-array) |
-| 57 | **LeetCode** | [Poor Pigs](https://leetcode.com/problems/poor-pigs/) | 🔴&nbsp;Hard | [Solution](leetcode/458-poor-pigs) |
-| 58 | **LeetCode** | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | 🟡&nbsp;Medium | [Solution](leetcode/50-powx-n) |
-| 59 | **LeetCode** | [Contiguous Array](https://leetcode.com/problems/contiguous-array/) | 🟡&nbsp;Medium | [Solution](leetcode/525-contiguous-array) |
-| 60 | **LeetCode** | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/) | 🟡&nbsp;Medium | [Solution](leetcode/540-single-element-in-a-sorted-array) |
-| 61 | **LeetCode** | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | 🟡&nbsp;Medium | [Solution](leetcode/560-subarray-sum-equals-k) |
-| 62 | **LeetCode** | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | 🟡&nbsp;Medium | [Solution](leetcode/6-zigzag-conversion) |
-| 63 | **LeetCode** | [Sum of Square Numbers](https://leetcode.com/problems/sum-of-square-numbers/) | 🟡&nbsp;Medium | [Solution](leetcode/633-sum-of-square-numbers) |
-| 64 | **LeetCode** | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | 🟢&nbsp;Easy | [Solution](leetcode/643-maximum-average-subarray-i) |
-| 65 | **LeetCode** | [Set Mismatch](https://leetcode.com/problems/set-mismatch/) | 🟢&nbsp;Easy | [Solution](leetcode/645-set-mismatch) |
-| 66 | **LeetCode** | [Plus One](https://leetcode.com/problems/plus-one/) | 🟢&nbsp;Easy | [Solution](leetcode/66-plus-one) |
-| 67 | **LeetCode** | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | 🟡&nbsp;Medium | [Solution](leetcode/7-reverse-integer) |
-| 68 | **LeetCode** | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | 🟡&nbsp;Medium | [Solution](leetcode/707-design-linked-list) |
-| 69 | **LeetCode** | [Simplify Path](https://leetcode.com/problems/simplify-path/) | 🟡&nbsp;Medium | [Solution](leetcode/71-simplify-path) |
-| 70 | **LeetCode** | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | 🟢&nbsp;Easy | [Solution](leetcode/724-find-pivot-index) |
-| 71 | **LeetCode** | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | 🟡&nbsp;Medium | [Solution](leetcode/739-daily-temperatures) |
-| 72 | **LeetCode** | [Subsets](https://leetcode.com/problems/subsets/) | 🟡&nbsp;Medium | [Solution](leetcode/78-subsets) |
-| 73 | **LeetCode** | [Rotate String](https://leetcode.com/problems/rotate-string/) | 🟢&nbsp;Easy | [Solution](leetcode/812-rotate-string) |
-| 74 | **LeetCode** | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | 🟢&nbsp;Easy | [Solution](leetcode/83-remove-duplicates-from-sorted-list) |
-| 75 | **LeetCode** | [Advantage Shuffle](https://leetcode.com/problems/advantage-shuffle/) | 🟡&nbsp;Medium | [Solution](leetcode/901-advantage-shuffle) |
-| 76 | **LeetCode** | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | 🟢&nbsp;Easy | [Solution](leetcode/908-middle-of-the-linked-list) |
-| 77 | **LeetCode** | [Sort an Array](https://leetcode.com/problems/sort-an-array/) | 🟡&nbsp;Medium | [Solution](leetcode/912-sort-an-array) |
-| 78 | **LeetCode** | [Distinct Subsequences II](https://leetcode.com/problems/distinct-subsequences-ii/) | 🔴&nbsp;Hard | [Solution](leetcode/977-distinct-subsequences-ii) |
-| 79 | **GFG** | [1 to n Without Loop](https://www.geeksforgeeks.org/problems/print-1-to-n-without-using-loops-1587115620/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/1%20to%20n%20Without%20Loop) |
-| 80 | **GFG** | [All Divisors of Number](https://www.geeksforgeeks.org/problems/all-divisors-of-a-number/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/All%20Divisors%20of%20Number) |
-| 81 | **GFG** | [Array to Linked List](https://www.geeksforgeeks.org/problems/introduction-to-linked-list/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Array%20to%20Linked%20List) |
-| 82 | **GFG** | [Count Digits in Number](https://www.geeksforgeeks.org/problems/count-total-digits-in-a-number/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Count%20Digits%20in%20Number) |
-| 83 | **GFG** | [Count Odd and Even](https://www.geeksforgeeks.org/problems/count-odd-even/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Count%20Odd%20and%20Even) |
-| 84 | **GFG** | [Decision Making](https://www.geeksforgeeks.org/problems/decision-making/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Decision%20Making) |
-| 85 | **GFG** | [Delete Alternate Nodes](https://www.geeksforgeeks.org/problems/delete-alternate-nodes/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Delete%20Alternate%20Nodes) |
-| 86 | **GFG** | [Delete Nodes with Greater on Right](https://www.geeksforgeeks.org/problems/delete-nodes-having-greater-value-on-right/1) | 🟡&nbsp;Medium | [Solution](Geeks%20For%20Geeks/Delete%20Nodes%20with%20Greater%20on%20Right) |
-| 87 | **GFG** | [Factorial](https://www.geeksforgeeks.org/problems/factorial5739/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Factorial) |
-| 88 | **GFG** | [First Occurrence in Sorted](https://www.geeksforgeeks.org/problems/binary-search-1587115620/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/First%20Occurrence%20in%20Sorted) |
-| 89 | **GFG** | [Frequency in Linked List](https://www.geeksforgeeks.org/problems/occurence-of-an-integer-in-a-linked-list/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Frequency%20in%20Linked%20List) |
-| 90 | **GFG** | [Frequency of Element](https://www.geeksforgeeks.org/problems/find-the-frequency/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Frequency%20of%20Element) |
-| 91 | **GFG** | [Friends Pairing Problem](https://www.geeksforgeeks.org/problems/friends-pairing-problem5425/1) | 🟡&nbsp;Medium | [Solution](Geeks%20For%20Geeks/Friends%20Pairing%20Problem) |
-| 92 | **GFG** | [Intersection in Y Shaped Lists](https://www.geeksforgeeks.org/problems/intersection-point-in-y-shapped-linked-lists/1) | 🟡&nbsp;Medium | [Solution](Geeks%20For%20Geeks/Intersection%20in%20Y%20Shaped%20Lists) |
-| 93 | **GFG** | [Largest in Array](https://www.geeksforgeeks.org/problems/largest-element-in-array4009/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Largest%20in%20Array) |
-| 94 | **GFG** | [Nth Fibonacci Using Recursion](https://www.geeksforgeeks.org/problems/fibonacci-using-recursion/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Nth%20Fibonacci%20Using%20Recursion) |
-| 95 | **GFG** | Odd or Even | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Odd%20or%20Even) |
-| 96 | **GFG** | [Palindrome Array](https://www.geeksforgeeks.org/problems/perfect-arrays4645/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Palindrome%20Array) |
-| 97 | **GFG** | [Palindrome Number](https://www.geeksforgeeks.org/problems/palindrome0746/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Palindrome%20Number) |
-| 98 | **GFG** | [Permute Arrays for Sum Threshold](https://www.geeksforgeeks.org/problems/permutations-in-array1747/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Permute%20Arrays%20for%20Sum%20Threshold) |
-| 99 | **GFG** | [Power Using Recursion](https://www.geeksforgeeks.org/problems/power-using-recursion/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Power%20Using%20Recursion) |
-| 100 | **GFG** | [Prime Number](https://www.geeksforgeeks.org/problems/prime-number2314/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Prime%20Number) |
-| 101 | **GFG** | [Print GFG n times](https://www.geeksforgeeks.org/problems/print-gfg-n-times/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Print%20GFG%20n%20times) |
-| 102 | **GFG** | [Remove duplicates from a sorted DLL](https://www.geeksforgeeks.org/problems/remove-duplicates-from-a-sorted-doubly-linked-list/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Remove%20duplicates%20from%20a%20sorted%20DLL) |
-| 103 | **GFG** | [Rotate Array by One](https://www.geeksforgeeks.org/problems/cyclically-rotate-an-array-by-one2614/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Rotate%20Array%20by%20One) |
-| 104 | **GFG** | [Sort Llinked List of 0s, 1s and 2s](https://www.geeksforgeeks.org/problems/given-a-linked-list-of-0s-1s-and-2s-sort-it/1) | 🟡&nbsp;Medium | [Solution](Geeks%20For%20Geeks/Sort%20Llinked%20List%20of%200s-%201s%20and%202s) |
-| 105 | **GFG** | [String Duplicates Removal](https://www.geeksforgeeks.org/problems/remove-all-duplicates-from-a-given-string4321/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/String%20Duplicates%20Removal) |
-| 106 | **GFG** | [Sum Of Digits](https://www.geeksforgeeks.org/problems/sum-of-digits1742/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Sum%20Of%20Digits) |
-| 107 | **GFG** | [Sum of Array](https://www.geeksforgeeks.org/problems/sum-all-array-elements/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Sum%20of%20Array) |
-| 108 | **GFG** | [Sum of Natural Numbers](https://www.geeksforgeeks.org/problems/reverse-coding2452/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Sum%20of%20Natural%20Numbers) |
-| 109 | **GFG** | [Toggle Case](https://www.geeksforgeeks.org/problems/toggle-case/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Toggle%20Case) |
-| 110 | **GFG** | [Ways To Tile A Floor](https://www.geeksforgeeks.org/problems/ways-to-tile-a-floor5836/1) | 🟡&nbsp;Medium | [Solution](Geeks%20For%20Geeks/Ways%20To%20Tile%20A%20Floor) |
-| 111 | **GFG** | [k Largest Elements](https://www.geeksforgeeks.org/problems/k-largest-elements4206/1) | 🟡&nbsp;Medium | [Solution](Geeks%20For%20Geeks/k%20Largest%20Elements) |
+| 56 | **LeetCode** | [Poor Pigs](https://leetcode.com/problems/poor-pigs/) | 🔴&nbsp;Hard | [Solution](leetcode/458-poor-pigs) |
+| 57 | **LeetCode** | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | 🟡&nbsp;Medium | [Solution](leetcode/50-powx-n) |
+| 58 | **LeetCode** | [Contiguous Array](https://leetcode.com/problems/contiguous-array/) | 🟡&nbsp;Medium | [Solution](leetcode/525-contiguous-array) |
+| 59 | **LeetCode** | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/) | 🟡&nbsp;Medium | [Solution](leetcode/540-single-element-in-a-sorted-array) |
+| 60 | **LeetCode** | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | 🟡&nbsp;Medium | [Solution](leetcode/560-subarray-sum-equals-k) |
+| 61 | **LeetCode** | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | 🟡&nbsp;Medium | [Solution](leetcode/6-zigzag-conversion) |
+| 62 | **LeetCode** | [Sum of Square Numbers](https://leetcode.com/problems/sum-of-square-numbers/) | 🟡&nbsp;Medium | [Solution](leetcode/633-sum-of-square-numbers) |
+| 63 | **LeetCode** | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | 🟢&nbsp;Easy | [Solution](leetcode/643-maximum-average-subarray-i) |
+| 64 | **LeetCode** | [Set Mismatch](https://leetcode.com/problems/set-mismatch/) | 🟢&nbsp;Easy | [Solution](leetcode/645-set-mismatch) |
+| 65 | **LeetCode** | [Plus One](https://leetcode.com/problems/plus-one/) | 🟢&nbsp;Easy | [Solution](leetcode/66-plus-one) |
+| 66 | **LeetCode** | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | 🟡&nbsp;Medium | [Solution](leetcode/7-reverse-integer) |
+| 67 | **LeetCode** | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | 🟡&nbsp;Medium | [Solution](leetcode/707-design-linked-list) |
+| 68 | **LeetCode** | [Simplify Path](https://leetcode.com/problems/simplify-path/) | 🟡&nbsp;Medium | [Solution](leetcode/71-simplify-path) |
+| 69 | **LeetCode** | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | 🟢&nbsp;Easy | [Solution](leetcode/724-find-pivot-index) |
+| 70 | **LeetCode** | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | 🟡&nbsp;Medium | [Solution](leetcode/739-daily-temperatures) |
+| 71 | **LeetCode** | [Subsets](https://leetcode.com/problems/subsets/) | 🟡&nbsp;Medium | [Solution](leetcode/78-subsets) |
+| 72 | **LeetCode** | [Rotate String](https://leetcode.com/problems/rotate-string/) | 🟢&nbsp;Easy | [Solution](leetcode/812-rotate-string) |
+| 73 | **LeetCode** | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | 🟢&nbsp;Easy | [Solution](leetcode/83-remove-duplicates-from-sorted-list) |
+| 74 | **LeetCode** | [Advantage Shuffle](https://leetcode.com/problems/advantage-shuffle/) | 🟡&nbsp;Medium | [Solution](leetcode/901-advantage-shuffle) |
+| 75 | **LeetCode** | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | 🟢&nbsp;Easy | [Solution](leetcode/908-middle-of-the-linked-list) |
+| 76 | **LeetCode** | [Sort an Array](https://leetcode.com/problems/sort-an-array/) | 🟡&nbsp;Medium | [Solution](leetcode/912-sort-an-array) |
+| 77 | **LeetCode** | [Distinct Subsequences II](https://leetcode.com/problems/distinct-subsequences-ii/) | 🔴&nbsp;Hard | [Solution](leetcode/977-distinct-subsequences-ii) |
+| 78 | **GFG** | [1 to n Without Loop](https://www.geeksforgeeks.org/problems/print-1-to-n-without-using-loops-1587115620/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/1%20to%20n%20Without%20Loop) |
+| 79 | **GFG** | [All Divisors of Number](https://www.geeksforgeeks.org/problems/all-divisors-of-a-number/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/All%20Divisors%20of%20Number) |
+| 80 | **GFG** | [Array to Linked List](https://www.geeksforgeeks.org/problems/introduction-to-linked-list/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Array%20to%20Linked%20List) |
+| 81 | **GFG** | [Count Digits in Number](https://www.geeksforgeeks.org/problems/count-total-digits-in-a-number/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Count%20Digits%20in%20Number) |
+| 82 | **GFG** | [Count Odd and Even](https://www.geeksforgeeks.org/problems/count-odd-even/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Count%20Odd%20and%20Even) |
+| 83 | **GFG** | [Decision Making](https://www.geeksforgeeks.org/problems/decision-making/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Decision%20Making) |
+| 84 | **GFG** | [Delete Alternate Nodes](https://www.geeksforgeeks.org/problems/delete-alternate-nodes/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Delete%20Alternate%20Nodes) |
+| 85 | **GFG** | [Factorial](https://www.geeksforgeeks.org/problems/factorial5739/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Factorial) |
+| 86 | **GFG** | [First Occurrence in Sorted](https://www.geeksforgeeks.org/problems/binary-search-1587115620/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/First%20Occurrence%20in%20Sorted) |
+| 87 | **GFG** | [Frequency in Linked List](https://www.geeksforgeeks.org/problems/occurence-of-an-integer-in-a-linked-list/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Frequency%20in%20Linked%20List) |
+| 88 | **GFG** | [Frequency of Element](https://www.geeksforgeeks.org/problems/find-the-frequency/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Frequency%20of%20Element) |
+| 89 | **GFG** | [Friends Pairing Problem](https://www.geeksforgeeks.org/problems/friends-pairing-problem5425/1) | 🟡&nbsp;Medium | [Solution](Geeks%20For%20Geeks/Friends%20Pairing%20Problem) |
+| 90 | **GFG** | [Largest in Array](https://www.geeksforgeeks.org/problems/largest-element-in-array4009/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Largest%20in%20Array) |
+| 91 | **GFG** | [Nth Fibonacci Using Recursion](https://www.geeksforgeeks.org/problems/fibonacci-using-recursion/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Nth%20Fibonacci%20Using%20Recursion) |
+| 92 | **GFG** | Odd or Even | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Odd%20or%20Even) |
+| 93 | **GFG** | [Palindrome Array](https://www.geeksforgeeks.org/problems/perfect-arrays4645/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Palindrome%20Array) |
+| 94 | **GFG** | [Palindrome Number](https://www.geeksforgeeks.org/problems/palindrome0746/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Palindrome%20Number) |
+| 95 | **GFG** | [Power Using Recursion](https://www.geeksforgeeks.org/problems/power-using-recursion/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Power%20Using%20Recursion) |
+| 96 | **GFG** | [Prime Number](https://www.geeksforgeeks.org/problems/prime-number2314/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Prime%20Number) |
+| 97 | **GFG** | [Print GFG n times](https://www.geeksforgeeks.org/problems/print-gfg-n-times/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Print%20GFG%20n%20times) |
+| 98 | **GFG** | [Remove duplicates from a sorted DLL](https://www.geeksforgeeks.org/problems/remove-duplicates-from-a-sorted-doubly-linked-list/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Remove%20duplicates%20from%20a%20sorted%20DLL) |
+| 99 | **GFG** | [Rotate Array by One](https://www.geeksforgeeks.org/problems/cyclically-rotate-an-array-by-one2614/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Rotate%20Array%20by%20One) |
+| 100 | **GFG** | [String Duplicates Removal](https://www.geeksforgeeks.org/problems/remove-all-duplicates-from-a-given-string4321/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/String%20Duplicates%20Removal) |
+| 101 | **GFG** | [Sum Of Digits](https://www.geeksforgeeks.org/problems/sum-of-digits1742/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Sum%20Of%20Digits) |
+| 102 | **GFG** | [Sum of Array](https://www.geeksforgeeks.org/problems/sum-all-array-elements/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Sum%20of%20Array) |
+| 103 | **GFG** | [Sum of Natural Numbers](https://www.geeksforgeeks.org/problems/reverse-coding2452/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Sum%20of%20Natural%20Numbers) |
+| 104 | **GFG** | [Toggle Case](https://www.geeksforgeeks.org/problems/toggle-case/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Toggle%20Case) |
+| 105 | **GFG** | [Ways To Tile A Floor](https://www.geeksforgeeks.org/problems/ways-to-tile-a-floor5836/1) | 🟡&nbsp;Medium | [Solution](Geeks%20For%20Geeks/Ways%20To%20Tile%20A%20Floor) |
 
 [⬆ Back to Summary](#-topic-summary)
 
@@ -285,11 +279,11 @@
 </details>
 
 <details id="searching-sorting">
-<summary><h3>📁 Searching & Sorting — 2/23 Solved (8.7%)</h3></summary>
+<summary><h3>📁 Searching & Sorting — 4/23 Solved (17.4%)</h3></summary>
 
 | Status | # | Problem | Companies | Notes / Remarks | Solution |
 | :---: | :---: | :--- | :--- | :--- | :--- |
-| ⬜ | 59 | [Permute Two Arrays such that Sum of Every Pair is Greater or Equal to K](https://www.geeksforgeeks.org/permute-two-arrays-sum-every-pair-greater-equal-k/) | Samsung | - | - |
+| ✅ | 59 | [Permute Two Arrays such that Sum of Every Pair is Greater or Equal to K](https://www.geeksforgeeks.org/permute-two-arrays-sum-every-pair-greater-equal-k/) | Samsung | - | [GFG](Geeks%20For%20Geeks/Permute%20Arrays%20for%20Sum%20Threshold) |
 | ⬜ | 60 | [counting sort](https://www.geeksforgeeks.org/counting-sort/) | Samsung+ Morgan Stanley+ Snapdeal + EPAM Systems | - | - |
 | ⬜ | 61 | [find common elements three sorted arrays](https://www.geeksforgeeks.org/find-common-elements-three-sorted-arrays/) | MAQ Software Microsoft VMWare | - | - |
 | ⬜ | 62 | [Searching in an array where adjacent differ by at most k](https://www.geeksforgeeks.org/searching-array-adjacent-differ-k/) | TCS Amazon | - | - |
@@ -300,7 +294,7 @@
 | ⬜ | 67 | [Maximum Sum Subsequence with no adjacent elements](https://www.geeksforgeeks.org/maximum-sum-such-that-no-two-elements-are-adjacent/) | Amazon FactSet Oxigen Wallet OYO Rooms Paytm Walmart Yahoo Adobe Flipkart | - | - |
 | ⬜ | 68 | [Merge Sorted Arrays using O(1) Space](https://www.geeksforgeeks.org/merge-two-sorted-arrays-o1-extra-space/) | Amdocs Brocade Goldman Sachs Juniper Networks Linkedin Microsoft Quikr Snapdeal Synopsys Zoho Adobe | - | - |
 | ⬜ | 69 | [Inversion of Array](https://practice.geeksforgeeks.org/problems/inversion-of-array-1587115620/1) | Adobe Amazon BankBazaar Flipkart Microsoft Myntra MakeMyTrip | - | - |
-| ⬜ | 70 | [Find Duplicates in O(n) Time and O(1) Extra Space](https://www.geeksforgeeks.org/find-duplicates-in-on-time-and-constant-extra-space/) | Amazon D-E-Shaw Flipkart Paytm Qualcomm Zoho | - | - |
+| ✅ | 70 | [Find Duplicates in O(n) Time and O(1) Extra Space](https://www.geeksforgeeks.org/find-duplicates-in-on-time-and-constant-extra-space/) | Amazon D-E-Shaw Flipkart Paytm Qualcomm Zoho | - | [LeetCode](leetcode/442-find-all-duplicates-in-an-array) |
 | ⬜ | 71 | [Radix Sort](https://www.geeksforgeeks.org/radix-sort/) | Amazon+ Microsoft | - | - |
 | ⬜ | 72 | [Product of Array except itself](https://www.geeksforgeeks.org/a-product-array-puzzle/) | Accolite Amazon D-E-Shaw Intuit Morgan Stanley Opera Microsoft Flipkart | - | - |
 | ⬜ | 73 | [Make all Array Elements Equal](https://www.geeksforgeeks.org/make-array-elements-equal-minimum-cost/) | Amazon | - | - |
@@ -349,7 +343,7 @@
 </details>
 
 <details id="linked-list">
-<summary><h3>📁 Linked List — 12/26 Solved (46.2%)</h3></summary>
+<summary><h3>📁 Linked List — 15/26 Solved (57.7%)</h3></summary>
 
 | Status | # | Problem | Companies | Notes / Remarks | Solution |
 | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -358,16 +352,16 @@
 | ✅ | 105 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Accolite Amazon Belzabar Brocade FactSet Flipkart MakeMyTrip Microsoft OATS Systems Oracle Samsung Synopsys Zoho | - | [LeetCode](leetcode/21-merge-two-sorted-lists) |
 | ✅ | 106 | [Delete without Head node](https://www.geeksforgeeks.org/given-only-a-pointer-to-a-node-to-be-deleted-in-a-singly-linked-list-how-do-you-delete-it/) | Amazon Goldman Sachs Kritikal Solutions Microsoft Samsung Visa | - | [LeetCode](leetcode/237-delete-node-in-a-linked-list) \| [GFG](Geeks%20For%20Geeks/Delete%20Node%20Without%20Linked%20List%20Head) |
 | ✅ | 107 | [Remove duplicates from an unsorted linked list](https://www.geeksforgeeks.org/remove-duplicates-from-an-unsorted-linked-list/) | Amazon Intuit | - | [GFG](Geeks%20For%20Geeks/Remove%20Duplicates%20from%20Linked%20List) |
-| ⬜ | 108 | [Sort a linked list of 0s-1s-or-2s](https://www.geeksforgeeks.org/sort-a-linked-list-of-0s-1s-or-2s/) | Microsoft Amazon MakeMyTrip | - | - |
+| ✅ | 108 | [Sort a linked list of 0s-1s-or-2s](https://www.geeksforgeeks.org/sort-a-linked-list-of-0s-1s-or-2s/) | Microsoft Amazon MakeMyTrip | - | [GFG](Geeks%20For%20Geeks/Sort%20Llinked%20List%20of%200s-%201s%20and%202s) |
 | ✅ | 109 | [Multiply two numbers represented linked lists](https://www.geeksforgeeks.org/multiply-two-numbers-represented-linked-lists/) | Amazon | - | [GFG](Geeks%20For%20Geeks/Multiply%20Two%20Linked%20Lists) |
 | ✅ | 110 | [Remove nth node from end of list](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Accolite Adobe Amazon Citicorp Epic Systems FactSet Hike MAQ Software Monotype Solutions Morgan Stanley OYO Rooms Qualcomm Samsung Snapdeal Flipkart | - | [LeetCode](leetcode/19-remove-nth-node-from-end-of-list) |
 | ✅ | 111 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Amazon Microsoft OYO Rooms Intuit | - | [LeetCode](leetcode/143-reorder-list) |
 | ✅ | 112 | [Detect and remove loop in a linked list](https://www.geeksforgeeks.org/detect-and-remove-loop-in-a-linked-list/) | Accolite Amazon D-E-Shaw Hike Lybrate Mahindra Comviva MakeMyTrip MAQ Software OYO Rooms Paytm Qualcomm Samsung SAP Labs Snapdeal Veritas VMWare Walmart Adobe | - | [LeetCode](leetcode/142-linked-list-cycle-ii) |
-| ⬜ | 113 | [Write a Function to get the Intersection Point of two Linked Lists](https://www.geeksforgeeks.org/write-a-function-to-get-the-intersection-point-of-two-linked-lists/) | Amazon | - | - |
+| ✅ | 113 | [Write a Function to get the Intersection Point of two Linked Lists](https://www.geeksforgeeks.org/write-a-function-to-get-the-intersection-point-of-two-linked-lists/) | Amazon | - | [GFG](Geeks%20For%20Geeks/Intersection%20in%20Y%20Shaped%20Lists) |
 | ⬜ | 114 | [Flatten a linked list with next and child pointers](https://www.geeksforgeeks.org/flatten-a-linked-list-with-next-and-child-pointers/) | Google | - | - |
 | ✅ | 115 | [Linked list in zig-zag fashion](https://www.geeksforgeeks.org/linked-list-in-zig-zag-fashion/) | Micorsoft | - | [GFG](Geeks%20For%20Geeks/Linked%20List%20in%20Zig-Zag%20fashion) |
 | ✅ | 116 | [Reverse a doubly linked list](https://practice.geeksforgeeks.org/problems/reverse-a-doubly-linked-list/1) | Walmart | - | [GFG](Geeks%20For%20Geeks/Reverse%20a%20Doubly%20Linked%20List) |
-| ⬜ | 117 | [Delete nodes which have a greater value on right side](https://www.geeksforgeeks.org/delete-nodes-which-have-a-greater-value-on-right-side/) | Amazon | - | - |
+| ✅ | 117 | [Delete nodes which have a greater value on right side](https://www.geeksforgeeks.org/delete-nodes-which-have-a-greater-value-on-right-side/) | Amazon | - | [GFG](Geeks%20For%20Geeks/Delete%20Nodes%20with%20Greater%20on%20Right) |
 | ⬜ | 118 | [Segregate even and odd Elements in a Linked List](https://www.geeksforgeeks.org/segregate-even-and-odd-elements-in-a-linked-list/) | Walmart | - | - |
 | ⬜ | 119 | [Point to next higher value node in a linked list with an Arbitrary Pointer](https://www.geeksforgeeks.org/point-to-next-higher-value-node-in-a-linked-list-with-an-arbitrary-pointer/) | GeekyAnts | - | - |
 | ⬜ | 120 | [Rearrange a given linked list in place](https://www.geeksforgeeks.org/rearrange-a-given-linked-list-in-place/) | Ola Uber | - | - |
@@ -528,16 +522,16 @@
 </details>
 
 <details id="heaps-hashing">
-<summary><h3>📁 Heaps & Hashing — 4/28 Solved (14.3%)</h3></summary>
+<summary><h3>📁 Heaps & Hashing — 6/28 Solved (21.4%)</h3></summary>
 
 | Status | # | Problem | Companies | Notes / Remarks | Solution |
 | :---: | :---: | :--- | :--- | :--- | :--- |
 | ⬜ | 232 | [Choose k array elements such that difference of maximum and minimum is minimized](https://www.geeksforgeeks.org/k-numbers-difference-maximum-minimum-k-number-minimized/) | - | - | - |
 | ✅ | 233 | [Heap Sort](https://www.geeksforgeeks.org/heap-sort/) | Adobe | - | [GFG](Geeks%20For%20Geeks/Heap%20Sort) |
 | ✅ | 234 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Amazon Microsoft | - | [LeetCode](leetcode/347-top-k-frequent-elements) |
-| ⬜ | 235 | [k largest elements in an array](https://www.geeksforgeeks.org/k-largestor-smallest-elements-in-an-array/) | Amazon Microsoft Walmart Adobe | - | - |
+| ✅ | 235 | [k largest elements in an array](https://www.geeksforgeeks.org/k-largestor-smallest-elements-in-an-array/) | Amazon Microsoft Walmart Adobe | - | [GFG](Geeks%20For%20Geeks/k%20Largest%20Elements) |
 | ✅ | 236 | [Next Greater Element](https://www.geeksforgeeks.org/next-greater-element/) | Amazon + Microsoft + Flipkart + Adobe | - | [GFG](Geeks%20For%20Geeks/Next%20Greater%20Element) |
-| ⬜ | 237 | [K’th Smallest/Largest Element in Unsorted Array](https://www.geeksforgeeks.org/kth-smallestlargest-element-unsorted-array/) | ABCO Accolite Amazon Cisco Hike Microsoft Snapdeal VMWare Google Adobe | - | - |
+| ✅ | 237 | [K’th Smallest/Largest Element in Unsorted Array](https://www.geeksforgeeks.org/kth-smallestlargest-element-unsorted-array/) | ABCO Accolite Amazon Cisco Hike Microsoft Snapdeal VMWare Google Adobe | - | [GFG](Geeks%20For%20Geeks/Kth%20Smallest) |
 | ⬜ | 238 | [Find the maximum repeating number in O(n) time and O(1) extra space](https://www.geeksforgeeks.org/find-the-maximum-repeating-number-in-ok-time/) | Accolite Amazon | - | - |
 | ⬜ | 239 | [K-th smallest element after removing some integers from natural numbers](https://www.geeksforgeeks.org/k-th-smallest-element-removing-integers-natural-numbers/) | ABCO Accolite Amazon Cisco Hike Microsoft Snapdeal VMWare Google Adobe | - | - |
 | ⬜ | 240 | [Find k closest elements to a given value](https://www.geeksforgeeks.org/find-k-closest-elements-given-value/) | Amazon OYO Rooms | - | - |

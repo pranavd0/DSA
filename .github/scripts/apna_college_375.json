@@ -671,6 +671,8 @@
     "companies": "Samsung",
     "remarks": "",
     "aliases": [
+      "permutations-in-array",
+      "permute-arrays-for-sum-threshold",
       "permute-two-arrays-such-that-sum-of-every-pair-is-greater-or-equal-to-k",
       "permute-two-arrays-sum-every-pair-greater-equal-k"
     ]
@@ -797,6 +799,7 @@
     "companies": "Amazon D-E-Shaw Flipkart Paytm Qualcomm Zoho",
     "remarks": "",
     "aliases": [
+      "find-all-duplicates-in-an-array",
       "find-duplicates-in-o-n-time-and-o-1-extra-space",
       "find-duplicates-in-on-time-and-constant-extra-space"
     ]
@@ -1240,7 +1243,10 @@
     "companies": "Microsoft Amazon MakeMyTrip",
     "remarks": "",
     "aliases": [
-      "sort-a-linked-list-of-0s-1s-or-2s"
+      "given-a-linked-list-of-0s-1s-and-2s-sort-it",
+      "sort-a-linked-list-of-0s-1s-or-2s",
+      "sort-linked-list-of-0s-1s-and-2s",
+      "sort-llinked-list-of-0s-1s-and-2s"
     ]
   },
   {
@@ -1298,6 +1304,10 @@
     "companies": "Amazon",
     "remarks": "",
     "aliases": [
+      "intersection-in-y-shaped-lists",
+      "intersection-of-two-linked-lists",
+      "intersection-point-in-y-shaped-linked-lists",
+      "intersection-point-in-y-shapped-linked-lists",
       "write-a-function-to-get-the-intersection-point-of-two-linked-lists"
     ]
   },
@@ -1342,7 +1352,9 @@
     "companies": "Amazon",
     "remarks": "",
     "aliases": [
-      "delete-nodes-which-have-a-greater-value-on-right-side"
+      "delete-nodes-having-greater-value-on-right",
+      "delete-nodes-which-have-a-greater-value-on-right-side",
+      "delete-nodes-with-greater-on-right"
     ]
   },
   {
@@ -2675,6 +2687,7 @@
     "companies": "Amazon Microsoft Walmart Adobe",
     "remarks": "",
     "aliases": [
+      "k-largest-elements",
       "k-largest-elements-in-an-array",
       "k-largestor-smallest-elements-in-an-array"
     ]
@@ -2699,6 +2712,8 @@
     "remarks": "",
     "aliases": [
       "k-th-smallest-largest-element-in-unsorted-array",
+      "kth-smallest",
+      "kth-smallest-element",
       "kth-smallestlargest-element-unsorted-array"
     ]
   },
