@@ -25,7 +25,7 @@
       <td><code>███░░░░░░░░░░░░░░░</code> <b>16.0%</b></td>
       <td rowspan="3" align="center" valign="middle">
         <a href="#-topic-summary">
-          <img src=".github/assets/total_solved_164.svg" alt="Total Solved: 164 Problems" width="165" />
+          <img src=".github/assets/total_solved_165.svg" alt="Total Solved: 165 Problems" width="165" />
         </a>
       </td>
     </tr>
@@ -37,7 +37,7 @@
     </tr>
     <tr>
       <td><b>🔥 Total Solved in Repo</b></td>
-      <td align="center"><code>164</code></td>
+      <td align="center"><code>165</code></td>
       <td align="center">-</td>
       <td><b>All Platforms</b></td>
     </tr>
@@ -358,7 +358,7 @@
 | ✅ | 110 | [Remove nth node from end of list](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Accolite Adobe Amazon Citicorp Epic Systems FactSet Hike MAQ Software Monotype Solutions Morgan Stanley OYO Rooms Qualcomm Samsung Snapdeal Flipkart | - | [LeetCode](leetcode/19-remove-nth-node-from-end-of-list) |
 | ✅ | 111 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Amazon Microsoft OYO Rooms Intuit | - | [LeetCode](leetcode/143-reorder-list) |
 | ✅ | 112 | [Detect and remove loop in a linked list](https://www.geeksforgeeks.org/detect-and-remove-loop-in-a-linked-list/) | Accolite Amazon D-E-Shaw Hike Lybrate Mahindra Comviva MakeMyTrip MAQ Software OYO Rooms Paytm Qualcomm Samsung SAP Labs Snapdeal Veritas VMWare Walmart Adobe | - | [LeetCode](leetcode/142-linked-list-cycle-ii) |
-| ✅ | 113 | [Write a Function to get the Intersection Point of two Linked Lists](https://www.geeksforgeeks.org/write-a-function-to-get-the-intersection-point-of-two-linked-lists/) | Amazon | - | [GFG](Geeks%20For%20Geeks/Intersection%20in%20Y%20Shaped%20Lists) |
+| ✅ | 113 | [Write a Function to get the Intersection Point of two Linked Lists](https://www.geeksforgeeks.org/write-a-function-to-get-the-intersection-point-of-two-linked-lists/) | Amazon | - | [LeetCode](leetcode/160-intersection-of-two-linked-lists) \| [GFG](Geeks%20For%20Geeks/Intersection%20in%20Y%20Shaped%20Lists) |
 | ⬜ | 114 | [Flatten a linked list with next and child pointers](https://www.geeksforgeeks.org/flatten-a-linked-list-with-next-and-child-pointers/) | Google | - | - |
 | ✅ | 115 | [Linked list in zig-zag fashion](https://www.geeksforgeeks.org/linked-list-in-zig-zag-fashion/) | Micorsoft | - | [GFG](Geeks%20For%20Geeks/Linked%20List%20in%20Zig-Zag%20fashion) |
 | ✅ | 116 | [Reverse a doubly linked list](https://practice.geeksforgeeks.org/problems/reverse-a-doubly-linked-list/1) | Walmart | - | [GFG](Geeks%20For%20Geeks/Reverse%20a%20Doubly%20Linked%20List) |
