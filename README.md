@@ -25,19 +25,19 @@
       <td><code>███░░░░░░░░░░░░░░░</code> <b>16.3%</b></td>
       <td rowspan="3" align="center" valign="middle">
         <a href="#-topic-summary">
-          <img src=".github/assets/total_solved_170.svg" alt="Total Solved: 170 Problems" width="165" />
+          <img src=".github/assets/total_solved_171.svg" alt="Total Solved: 171 Problems" width="165" />
         </a>
       </td>
     </tr>
     <tr>
       <td><b>🌟 Outside Sheet Problems</b></td>
-      <td align="center"><code>110</code></td>
+      <td align="center"><code>111</code></td>
       <td align="center">-</td>
       <td><code>██████████████████</code> <b>Tracked</b></td>
     </tr>
     <tr>
       <td><b>🔥 Total Solved in Repo</b></td>
-      <td align="center"><code>170</code></td>
+      <td align="center"><code>171</code></td>
       <td align="center">-</td>
       <td><b>All Platforms</b></td>
     </tr>
@@ -70,9 +70,9 @@
 ---
 
 <details id="additional-solved">
-<summary><h3>🌟 Outside Sheet Problems (110 Extra Solved)</h3></summary>
+<summary><h3>🌟 Outside Sheet Problems (111 Extra Solved)</h3></summary>
 
-> Additional 110 Problems Solved on LeetCode/GFG outside the Apna College sheet.
+> Additional 111 Problems Solved on LeetCode/GFG outside the Apna College sheet.
 
 | # | Platform | Problem | &nbsp;Difficulty&nbsp; | Solution |
 | :---: | :---: | :--- | :---: | :--- |
@@ -90,102 +90,103 @@
 | 12 | **LeetCode** | [Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | 🟢&nbsp;Easy | [Solution](leetcode/1385-find-the-distance-value-between-two-arrays) |
 | 13 | **LeetCode** | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | 🟢&nbsp;Easy | [Solution](leetcode/1480-running-sum-of-1d-array) |
 | 14 | **LeetCode** | [Circle and Rectangle Overlapping](https://leetcode.com/problems/circle-and-rectangle-overlapping/) | 🟡&nbsp;Medium | [Solution](leetcode/1501-circle-and-rectangle-overlapping) |
-| 15 | **LeetCode** | [Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/) | 🟡&nbsp;Medium | [Solution](leetcode/1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
-| 16 | **LeetCode** | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | 🟢&nbsp;Easy | [Solution](leetcode/1572-matrix-diagonal-sum) |
-| 17 | **LeetCode** | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | 🟡&nbsp;Medium | [Solution](leetcode/17-letter-combinations-of-a-phone-number) |
-| 18 | **LeetCode** | [Number of Sets of K Non-Overlapping Line Segments](https://leetcode.com/problems/number-of-sets-of-k-non-overlapping-line-segments/) | 🟡&nbsp;Medium | [Solution](leetcode/1725-number-of-sets-of-k-non-overlapping-line-segments) |
-| 19 | **LeetCode** | [Minimum Operations to Reduce X to Zero](https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/) | 🟡&nbsp;Medium | [Solution](leetcode/1776-minimum-operations-to-reduce-x-to-zero) |
-| 20 | **LeetCode** | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | 🟢&nbsp;Easy | [Solution](leetcode/1844-replace-all-digits-with-characters) |
-| 21 | **LeetCode** | [Egg Drop With 2 Eggs and N Floors](https://leetcode.com/problems/egg-drop-with-2-eggs-and-n-floors/) | 🟡&nbsp;Medium | [Solution](leetcode/1884-egg-drop-with-2-eggs-and-n-floors) |
-| 22 | **LeetCode** | [Minimum Difference Between Highest and Lowest of K Scores](https://leetcode.com/problems/minimum-difference-between-highest-and-lowest-of-k-scores/) | 🟢&nbsp;Easy | [Solution](leetcode/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
-| 23 | **LeetCode** | [Happy Number](https://leetcode.com/problems/happy-number/) | 🟢&nbsp;Easy | [Solution](leetcode/202-happy-number) |
-| 24 | **LeetCode** | [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | 🟢&nbsp;Easy | [Solution](leetcode/203-remove-linked-list-elements) |
-| 25 | **LeetCode** | [Count Primes](https://leetcode.com/problems/count-primes/) | 🟡&nbsp;Medium | [Solution](leetcode/204-count-primes) |
-| 26 | **LeetCode** | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | 🟡&nbsp;Medium | [Solution](leetcode/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
-| 27 | **LeetCode** | [Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | 🟢&nbsp;Easy | [Solution](leetcode/2124-check-if-all-as-appears-before-all-bs) |
-| 28 | **LeetCode** | [Count Elements With Strictly Smaller and Greater Elements](https://leetcode.com/problems/count-elements-with-strictly-smaller-and-greater-elements/) | 🟢&nbsp;Easy | [Solution](leetcode/2148-count-elements-with-strictly-smaller-and-greater-elements) |
-| 29 | **LeetCode** | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | 🟡&nbsp;Medium | [Solution](leetcode/22-generate-parentheses) |
-| 30 | **LeetCode** | [Count Nodes Equal to Average of Subtree](https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree/) | 🟡&nbsp;Medium | [Solution](leetcode/2265-count-nodes-equal-to-average-of-subtree) |
-| 31 | **LeetCode** | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | 🟡&nbsp;Medium | [Solution](leetcode/2295-replace-elements-in-an-array) |
-| 32 | **LeetCode** | [Minimum Recolors to Get K Consecutive Black Blocks](https://leetcode.com/problems/minimum-recolors-to-get-k-consecutive-black-blocks/) | 🟢&nbsp;Easy | [Solution](leetcode/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
-| 33 | **LeetCode** | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | 🟡&nbsp;Medium | [Solution](leetcode/24-swap-nodes-in-pairs) |
-| 34 | **LeetCode** | [Count Days Spent Together](https://leetcode.com/problems/count-days-spent-together/) | 🟢&nbsp;Easy | [Solution](leetcode/2409-count-days-spent-together) |
-| 35 | **LeetCode** | [Remove Nodes From Linked List](https://leetcode.com/problems/remove-nodes-from-linked-list/) | 🟡&nbsp;Medium | [Solution](leetcode/2487-remove-nodes-from-linked-list) |
-| 36 | **LeetCode** | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | 🟢&nbsp;Easy | [Solution](leetcode/2520-count-the-digits-that-divide-a-number) |
-| 37 | **LeetCode** | [Add Digits](https://leetcode.com/problems/add-digits/) | 🟢&nbsp;Easy | [Solution](leetcode/258-add-digits) |
-| 38 | **LeetCode** | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | 🟢&nbsp;Easy | [Solution](leetcode/28-find-the-index-of-the-first-occurrence-in-a-string) |
-| 39 | **LeetCode** | [Nim Game](https://leetcode.com/problems/nim-game/) | 🟢&nbsp;Easy | [Solution](leetcode/292-nim-game) |
-| 40 | **LeetCode** | [Count Elements With Maximum Frequency](https://leetcode.com/problems/count-elements-with-maximum-frequency/) | 🟢&nbsp;Easy | [Solution](leetcode/3005-count-elements-with-maximum-frequency) |
-| 41 | **LeetCode** | [Find Occurrences of an Element in an Array](https://leetcode.com/problems/find-occurrences-of-an-element-in-an-array/) | 🟡&nbsp;Medium | [Solution](leetcode/3159-find-occurrences-of-an-element-in-an-array) |
-| 42 | **LeetCode** | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | 🟡&nbsp;Medium | [Solution](leetcode/3331-find-subtree-sizes-after-changes) |
-| 43 | **LeetCode** | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | 🟢&nbsp;Easy | [Solution](leetcode/3360-stone-removal-game) |
-| 44 | **LeetCode** | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | 🟢&nbsp;Easy | [Solution](leetcode/3411-maximum-subarray-with-equal-products) |
-| 45 | **LeetCode** | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | 🟡&nbsp;Medium | [Solution](leetcode/3561-resulting-string-after-adjacent-removals) |
-| 46 | **LeetCode** | [Twisted Mirror Path Count](https://leetcode.com/problems/twisted-mirror-path-count/) | 🟡&nbsp;Medium | [Solution](leetcode/3665-twisted-mirror-path-count) |
-| 47 | **LeetCode** | [Unique 3-Digit Even Numbers](https://leetcode.com/problems/unique-3-digit-even-numbers/) | 🟢&nbsp;Easy | [Solution](leetcode/3799-unique-3-digit-even-numbers) |
-| 48 | **LeetCode** | [Reverse Degree of a String](https://leetcode.com/problems/reverse-degree-of-a-string/) | 🟢&nbsp;Easy | [Solution](leetcode/3811-reverse-degree-of-a-string) |
-| 49 | **LeetCode** | [Find X Value of Array I](https://leetcode.com/problems/find-x-value-of-array-i/) | 🟡&nbsp;Medium | [Solution](leetcode/3831-find-x-value-of-array-i) |
-| 50 | **LeetCode** | [Minimum Operations to Sort a String](https://leetcode.com/problems/minimum-operations-to-sort-a-string/) | 🟡&nbsp;Medium | [Solution](leetcode/3863-minimum-operations-to-sort-a-string) |
-| 51 | **LeetCode** | [Smallest Index With Digit Sum Equal to Index](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/) | 🟢&nbsp;Easy | [Solution](leetcode/3869-smallest-index-with-digit-sum-equal-to-index) |
-| 52 | **LeetCode** | [Minimum XOR Path in a Grid](https://leetcode.com/problems/minimum-xor-path-in-a-grid/) | 🟡&nbsp;Medium | [Solution](leetcode/3882-minimum-xor-path-in-a-grid) |
-| 53 | **LeetCode** | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | 🟢&nbsp;Easy | [Solution](leetcode/3884-first-matching-character-from-both-ends) |
-| 54 | **LeetCode** | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | 🟡&nbsp;Medium | [Solution](leetcode/3946-maximum-number-of-items-from-sale-i) |
-| 55 | **LeetCode** | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | 🟡&nbsp;Medium | [Solution](leetcode/3947-maximum-number-of-items-from-sale-ii) |
-| 56 | **LeetCode** | [Shortest Path With At Most K Consecutive Identical Characters](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/) | 🟡&nbsp;Medium | [Solution](leetcode/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
-| 57 | **LeetCode** | [Count Commas in Range](https://leetcode.com/problems/count-commas-in-range/) | 🟢&nbsp;Easy | [Solution](leetcode/4245-count-commas-in-range) |
-| 58 | **LeetCode** | [Count Commas in Range II](https://leetcode.com/problems/count-commas-in-range-ii/) | 🟡&nbsp;Medium | [Solution](leetcode/4248-count-commas-in-range-ii) |
-| 59 | **LeetCode** | [Poor Pigs](https://leetcode.com/problems/poor-pigs/) | 🔴&nbsp;Hard | [Solution](leetcode/458-poor-pigs) |
-| 60 | **LeetCode** | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | 🟡&nbsp;Medium | [Solution](leetcode/50-powx-n) |
-| 61 | **LeetCode** | [Contiguous Array](https://leetcode.com/problems/contiguous-array/) | 🟡&nbsp;Medium | [Solution](leetcode/525-contiguous-array) |
-| 62 | **LeetCode** | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/) | 🟡&nbsp;Medium | [Solution](leetcode/540-single-element-in-a-sorted-array) |
-| 63 | **LeetCode** | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | 🟡&nbsp;Medium | [Solution](leetcode/560-subarray-sum-equals-k) |
-| 64 | **LeetCode** | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | 🟡&nbsp;Medium | [Solution](leetcode/6-zigzag-conversion) |
-| 65 | **LeetCode** | [Sum of Square Numbers](https://leetcode.com/problems/sum-of-square-numbers/) | 🟡&nbsp;Medium | [Solution](leetcode/633-sum-of-square-numbers) |
-| 66 | **LeetCode** | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | 🟢&nbsp;Easy | [Solution](leetcode/643-maximum-average-subarray-i) |
-| 67 | **LeetCode** | [Set Mismatch](https://leetcode.com/problems/set-mismatch/) | 🟢&nbsp;Easy | [Solution](leetcode/645-set-mismatch) |
-| 68 | **LeetCode** | [Plus One](https://leetcode.com/problems/plus-one/) | 🟢&nbsp;Easy | [Solution](leetcode/66-plus-one) |
-| 69 | **LeetCode** | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | 🟡&nbsp;Medium | [Solution](leetcode/7-reverse-integer) |
-| 70 | **LeetCode** | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | 🟡&nbsp;Medium | [Solution](leetcode/707-design-linked-list) |
-| 71 | **LeetCode** | [Simplify Path](https://leetcode.com/problems/simplify-path/) | 🟡&nbsp;Medium | [Solution](leetcode/71-simplify-path) |
-| 72 | **LeetCode** | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | 🟢&nbsp;Easy | [Solution](leetcode/724-find-pivot-index) |
-| 73 | **LeetCode** | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | 🟡&nbsp;Medium | [Solution](leetcode/739-daily-temperatures) |
-| 74 | **LeetCode** | [Subsets](https://leetcode.com/problems/subsets/) | 🟡&nbsp;Medium | [Solution](leetcode/78-subsets) |
-| 75 | **LeetCode** | [Rotate String](https://leetcode.com/problems/rotate-string/) | 🟢&nbsp;Easy | [Solution](leetcode/812-rotate-string) |
-| 76 | **LeetCode** | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | 🟢&nbsp;Easy | [Solution](leetcode/83-remove-duplicates-from-sorted-list) |
-| 77 | **LeetCode** | [Advantage Shuffle](https://leetcode.com/problems/advantage-shuffle/) | 🟡&nbsp;Medium | [Solution](leetcode/901-advantage-shuffle) |
-| 78 | **LeetCode** | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | 🟢&nbsp;Easy | [Solution](leetcode/908-middle-of-the-linked-list) |
-| 79 | **LeetCode** | [Sort an Array](https://leetcode.com/problems/sort-an-array/) | 🟡&nbsp;Medium | [Solution](leetcode/912-sort-an-array) |
-| 80 | **LeetCode** | [Distinct Subsequences II](https://leetcode.com/problems/distinct-subsequences-ii/) | 🔴&nbsp;Hard | [Solution](leetcode/977-distinct-subsequences-ii) |
-| 81 | **GFG** | [1 to n Without Loop](https://www.geeksforgeeks.org/problems/print-1-to-n-without-using-loops-1587115620/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/1%20to%20n%20Without%20Loop) |
-| 82 | **GFG** | [All Divisors of Number](https://www.geeksforgeeks.org/problems/all-divisors-of-a-number/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/All%20Divisors%20of%20Number) |
-| 83 | **GFG** | [Array to Linked List](https://www.geeksforgeeks.org/problems/introduction-to-linked-list/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Array%20to%20Linked%20List) |
-| 84 | **GFG** | [Count Digits in Number](https://www.geeksforgeeks.org/problems/count-total-digits-in-a-number/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Count%20Digits%20in%20Number) |
-| 85 | **GFG** | [Count Odd and Even](https://www.geeksforgeeks.org/problems/count-odd-even/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Count%20Odd%20and%20Even) |
-| 86 | **GFG** | [Decision Making](https://www.geeksforgeeks.org/problems/decision-making/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Decision%20Making) |
-| 87 | **GFG** | [Delete Alternate Nodes](https://www.geeksforgeeks.org/problems/delete-alternate-nodes/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Delete%20Alternate%20Nodes) |
-| 88 | **GFG** | [Factorial](https://www.geeksforgeeks.org/problems/factorial5739/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Factorial) |
-| 89 | **GFG** | [First Occurrence in Sorted](https://www.geeksforgeeks.org/problems/binary-search-1587115620/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/First%20Occurrence%20in%20Sorted) |
-| 90 | **GFG** | [Frequency in Linked List](https://www.geeksforgeeks.org/problems/occurence-of-an-integer-in-a-linked-list/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Frequency%20in%20Linked%20List) |
-| 91 | **GFG** | [Frequency of Element](https://www.geeksforgeeks.org/problems/find-the-frequency/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Frequency%20of%20Element) |
-| 92 | **GFG** | [Friends Pairing Problem](https://www.geeksforgeeks.org/problems/friends-pairing-problem5425/1) | 🟡&nbsp;Medium | [Solution](Geeks%20For%20Geeks/Friends%20Pairing%20Problem) |
-| 93 | **GFG** | [K-th Missing in Natural Numbers](https://www.geeksforgeeks.org/problems/k-th-missing-element-in-natural-numbers/1) | 🟡&nbsp;Medium | [Solution](Geeks%20For%20Geeks/K-th%20Missing%20in%20Natural%20Numbers) |
-| 94 | **GFG** | [Largest in Array](https://www.geeksforgeeks.org/problems/largest-element-in-array4009/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Largest%20in%20Array) |
-| 95 | **GFG** | [Most Frequent in a Limited Range Array](https://www.geeksforgeeks.org/problems/maximum-repeating-number4858/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Most%20Frequent%20in%20a%20Limited%20Range%20Array) |
-| 96 | **GFG** | [Nth Fibonacci Using Recursion](https://www.geeksforgeeks.org/problems/fibonacci-using-recursion/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Nth%20Fibonacci%20Using%20Recursion) |
-| 97 | **GFG** | Odd or Even | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Odd%20or%20Even) |
-| 98 | **GFG** | [Palindrome Array](https://www.geeksforgeeks.org/problems/perfect-arrays4645/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Palindrome%20Array) |
-| 99 | **GFG** | [Palindrome Number](https://www.geeksforgeeks.org/problems/palindrome0746/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Palindrome%20Number) |
-| 100 | **GFG** | [Power Using Recursion](https://www.geeksforgeeks.org/problems/power-using-recursion/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Power%20Using%20Recursion) |
-| 101 | **GFG** | [Prime Number](https://www.geeksforgeeks.org/problems/prime-number2314/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Prime%20Number) |
-| 102 | **GFG** | [Print GFG n times](https://www.geeksforgeeks.org/problems/print-gfg-n-times/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Print%20GFG%20n%20times) |
-| 103 | **GFG** | [Remove duplicates from a sorted DLL](https://www.geeksforgeeks.org/problems/remove-duplicates-from-a-sorted-doubly-linked-list/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Remove%20duplicates%20from%20a%20sorted%20DLL) |
-| 104 | **GFG** | [Rotate Array by One](https://www.geeksforgeeks.org/problems/cyclically-rotate-an-array-by-one2614/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Rotate%20Array%20by%20One) |
-| 105 | **GFG** | [String Duplicates Removal](https://www.geeksforgeeks.org/problems/remove-all-duplicates-from-a-given-string4321/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/String%20Duplicates%20Removal) |
-| 106 | **GFG** | [Sum Of Digits](https://www.geeksforgeeks.org/problems/sum-of-digits1742/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Sum%20Of%20Digits) |
-| 107 | **GFG** | [Sum of Array](https://www.geeksforgeeks.org/problems/sum-all-array-elements/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Sum%20of%20Array) |
-| 108 | **GFG** | [Sum of Natural Numbers](https://www.geeksforgeeks.org/problems/reverse-coding2452/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Sum%20of%20Natural%20Numbers) |
-| 109 | **GFG** | [Toggle Case](https://www.geeksforgeeks.org/problems/toggle-case/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Toggle%20Case) |
-| 110 | **GFG** | [Ways To Tile A Floor](https://www.geeksforgeeks.org/problems/ways-to-tile-a-floor5836/1) | 🟡&nbsp;Medium | [Solution](Geeks%20For%20Geeks/Ways%20To%20Tile%20A%20Floor) |
+| 15 | **LeetCode** | [Kth Missing Positive Number](https://leetcode.com/problems/kth-missing-positive-number/) | 🟢&nbsp;Easy | [Solution](leetcode/1539-kth-missing-positive-number) |
+| 16 | **LeetCode** | [Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/) | 🟡&nbsp;Medium | [Solution](leetcode/1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| 17 | **LeetCode** | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | 🟢&nbsp;Easy | [Solution](leetcode/1572-matrix-diagonal-sum) |
+| 18 | **LeetCode** | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | 🟡&nbsp;Medium | [Solution](leetcode/17-letter-combinations-of-a-phone-number) |
+| 19 | **LeetCode** | [Number of Sets of K Non-Overlapping Line Segments](https://leetcode.com/problems/number-of-sets-of-k-non-overlapping-line-segments/) | 🟡&nbsp;Medium | [Solution](leetcode/1725-number-of-sets-of-k-non-overlapping-line-segments) |
+| 20 | **LeetCode** | [Minimum Operations to Reduce X to Zero](https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/) | 🟡&nbsp;Medium | [Solution](leetcode/1776-minimum-operations-to-reduce-x-to-zero) |
+| 21 | **LeetCode** | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | 🟢&nbsp;Easy | [Solution](leetcode/1844-replace-all-digits-with-characters) |
+| 22 | **LeetCode** | [Egg Drop With 2 Eggs and N Floors](https://leetcode.com/problems/egg-drop-with-2-eggs-and-n-floors/) | 🟡&nbsp;Medium | [Solution](leetcode/1884-egg-drop-with-2-eggs-and-n-floors) |
+| 23 | **LeetCode** | [Minimum Difference Between Highest and Lowest of K Scores](https://leetcode.com/problems/minimum-difference-between-highest-and-lowest-of-k-scores/) | 🟢&nbsp;Easy | [Solution](leetcode/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
+| 24 | **LeetCode** | [Happy Number](https://leetcode.com/problems/happy-number/) | 🟢&nbsp;Easy | [Solution](leetcode/202-happy-number) |
+| 25 | **LeetCode** | [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | 🟢&nbsp;Easy | [Solution](leetcode/203-remove-linked-list-elements) |
+| 26 | **LeetCode** | [Count Primes](https://leetcode.com/problems/count-primes/) | 🟡&nbsp;Medium | [Solution](leetcode/204-count-primes) |
+| 27 | **LeetCode** | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | 🟡&nbsp;Medium | [Solution](leetcode/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| 28 | **LeetCode** | [Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | 🟢&nbsp;Easy | [Solution](leetcode/2124-check-if-all-as-appears-before-all-bs) |
+| 29 | **LeetCode** | [Count Elements With Strictly Smaller and Greater Elements](https://leetcode.com/problems/count-elements-with-strictly-smaller-and-greater-elements/) | 🟢&nbsp;Easy | [Solution](leetcode/2148-count-elements-with-strictly-smaller-and-greater-elements) |
+| 30 | **LeetCode** | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | 🟡&nbsp;Medium | [Solution](leetcode/22-generate-parentheses) |
+| 31 | **LeetCode** | [Count Nodes Equal to Average of Subtree](https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree/) | 🟡&nbsp;Medium | [Solution](leetcode/2265-count-nodes-equal-to-average-of-subtree) |
+| 32 | **LeetCode** | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | 🟡&nbsp;Medium | [Solution](leetcode/2295-replace-elements-in-an-array) |
+| 33 | **LeetCode** | [Minimum Recolors to Get K Consecutive Black Blocks](https://leetcode.com/problems/minimum-recolors-to-get-k-consecutive-black-blocks/) | 🟢&nbsp;Easy | [Solution](leetcode/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
+| 34 | **LeetCode** | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | 🟡&nbsp;Medium | [Solution](leetcode/24-swap-nodes-in-pairs) |
+| 35 | **LeetCode** | [Count Days Spent Together](https://leetcode.com/problems/count-days-spent-together/) | 🟢&nbsp;Easy | [Solution](leetcode/2409-count-days-spent-together) |
+| 36 | **LeetCode** | [Remove Nodes From Linked List](https://leetcode.com/problems/remove-nodes-from-linked-list/) | 🟡&nbsp;Medium | [Solution](leetcode/2487-remove-nodes-from-linked-list) |
+| 37 | **LeetCode** | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | 🟢&nbsp;Easy | [Solution](leetcode/2520-count-the-digits-that-divide-a-number) |
+| 38 | **LeetCode** | [Add Digits](https://leetcode.com/problems/add-digits/) | 🟢&nbsp;Easy | [Solution](leetcode/258-add-digits) |
+| 39 | **LeetCode** | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | 🟢&nbsp;Easy | [Solution](leetcode/28-find-the-index-of-the-first-occurrence-in-a-string) |
+| 40 | **LeetCode** | [Nim Game](https://leetcode.com/problems/nim-game/) | 🟢&nbsp;Easy | [Solution](leetcode/292-nim-game) |
+| 41 | **LeetCode** | [Count Elements With Maximum Frequency](https://leetcode.com/problems/count-elements-with-maximum-frequency/) | 🟢&nbsp;Easy | [Solution](leetcode/3005-count-elements-with-maximum-frequency) |
+| 42 | **LeetCode** | [Find Occurrences of an Element in an Array](https://leetcode.com/problems/find-occurrences-of-an-element-in-an-array/) | 🟡&nbsp;Medium | [Solution](leetcode/3159-find-occurrences-of-an-element-in-an-array) |
+| 43 | **LeetCode** | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | 🟡&nbsp;Medium | [Solution](leetcode/3331-find-subtree-sizes-after-changes) |
+| 44 | **LeetCode** | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | 🟢&nbsp;Easy | [Solution](leetcode/3360-stone-removal-game) |
+| 45 | **LeetCode** | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | 🟢&nbsp;Easy | [Solution](leetcode/3411-maximum-subarray-with-equal-products) |
+| 46 | **LeetCode** | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | 🟡&nbsp;Medium | [Solution](leetcode/3561-resulting-string-after-adjacent-removals) |
+| 47 | **LeetCode** | [Twisted Mirror Path Count](https://leetcode.com/problems/twisted-mirror-path-count/) | 🟡&nbsp;Medium | [Solution](leetcode/3665-twisted-mirror-path-count) |
+| 48 | **LeetCode** | [Unique 3-Digit Even Numbers](https://leetcode.com/problems/unique-3-digit-even-numbers/) | 🟢&nbsp;Easy | [Solution](leetcode/3799-unique-3-digit-even-numbers) |
+| 49 | **LeetCode** | [Reverse Degree of a String](https://leetcode.com/problems/reverse-degree-of-a-string/) | 🟢&nbsp;Easy | [Solution](leetcode/3811-reverse-degree-of-a-string) |
+| 50 | **LeetCode** | [Find X Value of Array I](https://leetcode.com/problems/find-x-value-of-array-i/) | 🟡&nbsp;Medium | [Solution](leetcode/3831-find-x-value-of-array-i) |
+| 51 | **LeetCode** | [Minimum Operations to Sort a String](https://leetcode.com/problems/minimum-operations-to-sort-a-string/) | 🟡&nbsp;Medium | [Solution](leetcode/3863-minimum-operations-to-sort-a-string) |
+| 52 | **LeetCode** | [Smallest Index With Digit Sum Equal to Index](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/) | 🟢&nbsp;Easy | [Solution](leetcode/3869-smallest-index-with-digit-sum-equal-to-index) |
+| 53 | **LeetCode** | [Minimum XOR Path in a Grid](https://leetcode.com/problems/minimum-xor-path-in-a-grid/) | 🟡&nbsp;Medium | [Solution](leetcode/3882-minimum-xor-path-in-a-grid) |
+| 54 | **LeetCode** | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | 🟢&nbsp;Easy | [Solution](leetcode/3884-first-matching-character-from-both-ends) |
+| 55 | **LeetCode** | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | 🟡&nbsp;Medium | [Solution](leetcode/3946-maximum-number-of-items-from-sale-i) |
+| 56 | **LeetCode** | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | 🟡&nbsp;Medium | [Solution](leetcode/3947-maximum-number-of-items-from-sale-ii) |
+| 57 | **LeetCode** | [Shortest Path With At Most K Consecutive Identical Characters](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/) | 🟡&nbsp;Medium | [Solution](leetcode/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| 58 | **LeetCode** | [Count Commas in Range](https://leetcode.com/problems/count-commas-in-range/) | 🟢&nbsp;Easy | [Solution](leetcode/4245-count-commas-in-range) |
+| 59 | **LeetCode** | [Count Commas in Range II](https://leetcode.com/problems/count-commas-in-range-ii/) | 🟡&nbsp;Medium | [Solution](leetcode/4248-count-commas-in-range-ii) |
+| 60 | **LeetCode** | [Poor Pigs](https://leetcode.com/problems/poor-pigs/) | 🔴&nbsp;Hard | [Solution](leetcode/458-poor-pigs) |
+| 61 | **LeetCode** | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | 🟡&nbsp;Medium | [Solution](leetcode/50-powx-n) |
+| 62 | **LeetCode** | [Contiguous Array](https://leetcode.com/problems/contiguous-array/) | 🟡&nbsp;Medium | [Solution](leetcode/525-contiguous-array) |
+| 63 | **LeetCode** | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/) | 🟡&nbsp;Medium | [Solution](leetcode/540-single-element-in-a-sorted-array) |
+| 64 | **LeetCode** | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | 🟡&nbsp;Medium | [Solution](leetcode/560-subarray-sum-equals-k) |
+| 65 | **LeetCode** | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | 🟡&nbsp;Medium | [Solution](leetcode/6-zigzag-conversion) |
+| 66 | **LeetCode** | [Sum of Square Numbers](https://leetcode.com/problems/sum-of-square-numbers/) | 🟡&nbsp;Medium | [Solution](leetcode/633-sum-of-square-numbers) |
+| 67 | **LeetCode** | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | 🟢&nbsp;Easy | [Solution](leetcode/643-maximum-average-subarray-i) |
+| 68 | **LeetCode** | [Set Mismatch](https://leetcode.com/problems/set-mismatch/) | 🟢&nbsp;Easy | [Solution](leetcode/645-set-mismatch) |
+| 69 | **LeetCode** | [Plus One](https://leetcode.com/problems/plus-one/) | 🟢&nbsp;Easy | [Solution](leetcode/66-plus-one) |
+| 70 | **LeetCode** | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | 🟡&nbsp;Medium | [Solution](leetcode/7-reverse-integer) |
+| 71 | **LeetCode** | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | 🟡&nbsp;Medium | [Solution](leetcode/707-design-linked-list) |
+| 72 | **LeetCode** | [Simplify Path](https://leetcode.com/problems/simplify-path/) | 🟡&nbsp;Medium | [Solution](leetcode/71-simplify-path) |
+| 73 | **LeetCode** | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | 🟢&nbsp;Easy | [Solution](leetcode/724-find-pivot-index) |
+| 74 | **LeetCode** | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | 🟡&nbsp;Medium | [Solution](leetcode/739-daily-temperatures) |
+| 75 | **LeetCode** | [Subsets](https://leetcode.com/problems/subsets/) | 🟡&nbsp;Medium | [Solution](leetcode/78-subsets) |
+| 76 | **LeetCode** | [Rotate String](https://leetcode.com/problems/rotate-string/) | 🟢&nbsp;Easy | [Solution](leetcode/812-rotate-string) |
+| 77 | **LeetCode** | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | 🟢&nbsp;Easy | [Solution](leetcode/83-remove-duplicates-from-sorted-list) |
+| 78 | **LeetCode** | [Advantage Shuffle](https://leetcode.com/problems/advantage-shuffle/) | 🟡&nbsp;Medium | [Solution](leetcode/901-advantage-shuffle) |
+| 79 | **LeetCode** | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | 🟢&nbsp;Easy | [Solution](leetcode/908-middle-of-the-linked-list) |
+| 80 | **LeetCode** | [Sort an Array](https://leetcode.com/problems/sort-an-array/) | 🟡&nbsp;Medium | [Solution](leetcode/912-sort-an-array) |
+| 81 | **LeetCode** | [Distinct Subsequences II](https://leetcode.com/problems/distinct-subsequences-ii/) | 🔴&nbsp;Hard | [Solution](leetcode/977-distinct-subsequences-ii) |
+| 82 | **GFG** | [1 to n Without Loop](https://www.geeksforgeeks.org/problems/print-1-to-n-without-using-loops-1587115620/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/1%20to%20n%20Without%20Loop) |
+| 83 | **GFG** | [All Divisors of Number](https://www.geeksforgeeks.org/problems/all-divisors-of-a-number/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/All%20Divisors%20of%20Number) |
+| 84 | **GFG** | [Array to Linked List](https://www.geeksforgeeks.org/problems/introduction-to-linked-list/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Array%20to%20Linked%20List) |
+| 85 | **GFG** | [Count Digits in Number](https://www.geeksforgeeks.org/problems/count-total-digits-in-a-number/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Count%20Digits%20in%20Number) |
+| 86 | **GFG** | [Count Odd and Even](https://www.geeksforgeeks.org/problems/count-odd-even/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Count%20Odd%20and%20Even) |
+| 87 | **GFG** | [Decision Making](https://www.geeksforgeeks.org/problems/decision-making/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Decision%20Making) |
+| 88 | **GFG** | [Delete Alternate Nodes](https://www.geeksforgeeks.org/problems/delete-alternate-nodes/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Delete%20Alternate%20Nodes) |
+| 89 | **GFG** | [Factorial](https://www.geeksforgeeks.org/problems/factorial5739/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Factorial) |
+| 90 | **GFG** | [First Occurrence in Sorted](https://www.geeksforgeeks.org/problems/binary-search-1587115620/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/First%20Occurrence%20in%20Sorted) |
+| 91 | **GFG** | [Frequency in Linked List](https://www.geeksforgeeks.org/problems/occurence-of-an-integer-in-a-linked-list/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Frequency%20in%20Linked%20List) |
+| 92 | **GFG** | [Frequency of Element](https://www.geeksforgeeks.org/problems/find-the-frequency/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Frequency%20of%20Element) |
+| 93 | **GFG** | [Friends Pairing Problem](https://www.geeksforgeeks.org/problems/friends-pairing-problem5425/1) | 🟡&nbsp;Medium | [Solution](Geeks%20For%20Geeks/Friends%20Pairing%20Problem) |
+| 94 | **GFG** | [K-th Missing in Natural Numbers](https://www.geeksforgeeks.org/problems/k-th-missing-element-in-natural-numbers/1) | 🟡&nbsp;Medium | [Solution](Geeks%20For%20Geeks/K-th%20Missing%20in%20Natural%20Numbers) |
+| 95 | **GFG** | [Largest in Array](https://www.geeksforgeeks.org/problems/largest-element-in-array4009/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Largest%20in%20Array) |
+| 96 | **GFG** | [Most Frequent in a Limited Range Array](https://www.geeksforgeeks.org/problems/maximum-repeating-number4858/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Most%20Frequent%20in%20a%20Limited%20Range%20Array) |
+| 97 | **GFG** | [Nth Fibonacci Using Recursion](https://www.geeksforgeeks.org/problems/fibonacci-using-recursion/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Nth%20Fibonacci%20Using%20Recursion) |
+| 98 | **GFG** | Odd or Even | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Odd%20or%20Even) |
+| 99 | **GFG** | [Palindrome Array](https://www.geeksforgeeks.org/problems/perfect-arrays4645/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Palindrome%20Array) |
+| 100 | **GFG** | [Palindrome Number](https://www.geeksforgeeks.org/problems/palindrome0746/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Palindrome%20Number) |
+| 101 | **GFG** | [Power Using Recursion](https://www.geeksforgeeks.org/problems/power-using-recursion/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Power%20Using%20Recursion) |
+| 102 | **GFG** | [Prime Number](https://www.geeksforgeeks.org/problems/prime-number2314/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Prime%20Number) |
+| 103 | **GFG** | [Print GFG n times](https://www.geeksforgeeks.org/problems/print-gfg-n-times/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Print%20GFG%20n%20times) |
+| 104 | **GFG** | [Remove duplicates from a sorted DLL](https://www.geeksforgeeks.org/problems/remove-duplicates-from-a-sorted-doubly-linked-list/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Remove%20duplicates%20from%20a%20sorted%20DLL) |
+| 105 | **GFG** | [Rotate Array by One](https://www.geeksforgeeks.org/problems/cyclically-rotate-an-array-by-one2614/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Rotate%20Array%20by%20One) |
+| 106 | **GFG** | [String Duplicates Removal](https://www.geeksforgeeks.org/problems/remove-all-duplicates-from-a-given-string4321/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/String%20Duplicates%20Removal) |
+| 107 | **GFG** | [Sum Of Digits](https://www.geeksforgeeks.org/problems/sum-of-digits1742/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Sum%20Of%20Digits) |
+| 108 | **GFG** | [Sum of Array](https://www.geeksforgeeks.org/problems/sum-all-array-elements/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Sum%20of%20Array) |
+| 109 | **GFG** | [Sum of Natural Numbers](https://www.geeksforgeeks.org/problems/reverse-coding2452/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Sum%20of%20Natural%20Numbers) |
+| 110 | **GFG** | [Toggle Case](https://www.geeksforgeeks.org/problems/toggle-case/1) | 🟢&nbsp;Easy | [Solution](Geeks%20For%20Geeks/Toggle%20Case) |
+| 111 | **GFG** | [Ways To Tile A Floor](https://www.geeksforgeeks.org/problems/ways-to-tile-a-floor5836/1) | 🟡&nbsp;Medium | [Solution](Geeks%20For%20Geeks/Ways%20To%20Tile%20A%20Floor) |
 
 [⬆ Back to Summary](#-topic-summary)
 
