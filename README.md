@@ -20,12 +20,12 @@
   <tbody>
     <tr>
       <td><b>🎯 Apna College Sheet</b></td>
-      <td align="center"><code>60</code></td>
+      <td align="center"><code>61</code></td>
       <td align="center"><code>375</code></td>
-      <td><code>███░░░░░░░░░░░░░░░</code> <b>16.0%</b></td>
+      <td><code>███░░░░░░░░░░░░░░░</code> <b>16.3%</b></td>
       <td rowspan="3" align="center" valign="middle">
         <a href="#-topic-summary">
-          <img src=".github/assets/total_solved_168.svg" alt="Total Solved: 168 Problems" width="165" />
+          <img src=".github/assets/total_solved_169.svg" alt="Total Solved: 169 Problems" width="165" />
         </a>
       </td>
     </tr>
@@ -37,7 +37,7 @@
     </tr>
     <tr>
       <td><b>🔥 Total Solved in Repo</b></td>
-      <td align="center"><code>168</code></td>
+      <td align="center"><code>169</code></td>
       <td align="center">-</td>
       <td><b>All Platforms</b></td>
     </tr>
@@ -53,7 +53,7 @@
 | **Arrays** | `16` | `26` | `█████████░░░░░░` 61.5% | [View](#arrays) |
 | **Strings** | `10` | `22` | `███████░░░░░░░░` 45.5% | [View](#strings) |
 | **2D Arrays** | `3` | `10` | `████░░░░░░░░░░░` 30.0% | [View](#2d-arrays) |
-| **Searching & Sorting** | `4` | `23` | `███░░░░░░░░░░░░` 17.4% | [View](#searching-sorting) |
+| **Searching & Sorting** | `5` | `23` | `███░░░░░░░░░░░░` 21.7% | [View](#searching-sorting) |
 | **Backtracking** | `0` | `21` | `░░░░░░░░░░░░░░░` 0.0% | [View](#backtracking) |
 | **Linked List** | `15` | `26` | `█████████░░░░░░` 57.7% | [View](#linked-list) |
 | **Stacks & Queues** | `1` | `27` | `█░░░░░░░░░░░░░░` 3.7% | [View](#stacks-queues) |
@@ -283,7 +283,7 @@
 </details>
 
 <details id="searching-sorting">
-<summary><h3>📁 Searching & Sorting — 4/23 Solved (17.4%)</h3></summary>
+<summary><h3>📁 Searching & Sorting — 5/23 Solved (21.7%)</h3></summary>
 
 | Status | # | Problem | Companies | Notes / Remarks | Solution |
 | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -293,7 +293,7 @@
 | ⬜ | 62 | [Searching in an array where adjacent differ by at most k](https://www.geeksforgeeks.org/searching-array-adjacent-differ-k/) | TCS Amazon | - | - |
 | ⬜ | 63 | [ceiling in a sorted array](https://www.geeksforgeeks.org/ceiling-in-a-sorted-array/) | TCS | - | - |
 | ⬜ | 64 | [Piar with given difference](https://www.geeksforgeeks.org/find-a-pair-with-the-given-difference/) | Amazon Visa | - | - |
-| ⬜ | 65 | [majority element](https://www.geeksforgeeks.org/majority-element/) | Amazon+ Google | - | - |
+| ✅ | 65 | [majority element](https://www.geeksforgeeks.org/majority-element/) | Amazon+ Google | - | [LeetCode](leetcode/169-majority-element) |
 | ⬜ | 66 | [count triplets with sum smaller that a given value](https://www.geeksforgeeks.org/count-triplets-with-sum-smaller-that-a-given-value/) | Amazon SAP Labs | - | - |
 | ⬜ | 67 | [Maximum Sum Subsequence with no adjacent elements](https://www.geeksforgeeks.org/maximum-sum-such-that-no-two-elements-are-adjacent/) | Amazon FactSet Oxigen Wallet OYO Rooms Paytm Walmart Yahoo Adobe Flipkart | - | - |
 | ⬜ | 68 | [Merge Sorted Arrays using O(1) Space](https://www.geeksforgeeks.org/merge-two-sorted-arrays-o1-extra-space/) | Amdocs Brocade Goldman Sachs Juniper Networks Linkedin Microsoft Quikr Snapdeal Synopsys Zoho Adobe | - | - |
