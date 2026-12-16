@@ -1,0 +1,18 @@
+# K-th Missing in Natural Numbers
+
+- Platform: GeeksforGeeks
+- Language: Java
+- Difficulty: Medium
+- Topics: Arrays, Sorting
+- Runtime: 0.59 s
+- Memory: N/A
+- Problem URL: https://www.geeksforgeeks.org/problems/k-th-missing-element-in-natural-numbers/1
+- Synced: 2026-12-16T06:35:31.139Z
+
+## Problem Description
+
+<p data-pm-slice="1 1 []"><span style="font-size: 14pt;">Given an array <strong>arr[]</strong> of distinct<strong> </strong>positive integers and a positive integer <strong>k</strong>. Consider an infinite sequence of natural numbers starting from 1. The task is to remove all elements present in arr[] from this sequence.</span></p><p><span style="font-size: 14pt;">Find the k-th smallest number in the remaining sequence.</span></p><p><span style="font-size: 14pt;"><strong>Note:</strong> Your solution must run in&nbsp;O(1) auxiliary space.</span></p><p><span style="font-size: 14pt;"><strong>Examples:</strong></span></p><pre><span style="font-size: 14pt;"><strong>Input: </strong>arr[] = [1, 9, 5, 2], k = 6<strong><br />Output: </strong>10<strong><br />Explanation: </strong>After removing [1, 2, 5, 9] from the natural numbers, the remaining sequence is: 3, 4, 6, 7, 8, 10, 11, .... and so on. The 6th number in this sequence is 10, so the answer is 10.</span></pre><pre><span style="font-size: 14pt;"><strong>Input:</strong> arr[] = [1, 2, 3, 4], k = 1<br /><strong>Output:</strong> 5<br /><strong>Explanation:</strong> After removing [1, 2, 3, 4] from the natural numbers, the remaining sequence is: 5, 6, 7, .... and so on. The 1st number in the sequence is 5, so the answer is 5.</span></pre>
+
+## Explanation
+
+This solution was accepted on GeeksforGeeks using Java. The detected topics are Arrays, Sorting. Review the synced source file for the implementation details.

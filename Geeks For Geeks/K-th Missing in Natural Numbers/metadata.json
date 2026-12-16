@@ -1,0 +1,15 @@
+{
+  "problemTitle": "K-th Missing in Natural Numbers",
+  "problemUrl": "https://www.geeksforgeeks.org/problems/k-th-missing-element-in-natural-numbers/1",
+  "platform": "GeeksforGeeks",
+  "difficulty": "Medium",
+  "language": "Java",
+  "runtime": "0.59 s",
+  "memoryUsage": "N/A",
+  "tags": [
+    "Arrays",
+    "Sorting"
+  ],
+  "submissionId": "xg39g3",
+  "submissionTimestamp": "2026-12-16T06:35:31.139Z"
+}
