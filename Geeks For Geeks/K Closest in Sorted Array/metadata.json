@@ -1,0 +1,19 @@
+{
+  "problemTitle": "K Closest in Sorted Array",
+  "problemUrl": "https://www.geeksforgeeks.org/problems/k-closest-elements3619/1",
+  "platform": "GeeksforGeeks",
+  "difficulty": "Medium",
+  "language": "Java",
+  "runtime": "1.08 s",
+  "memoryUsage": "N/A",
+  "tags": [
+    "Amazon",
+    "OYO Rooms",
+    "Arrays",
+    "Binary Search",
+    "STL",
+    "Priority Queue"
+  ],
+  "submissionId": "m823h9",
+  "submissionTimestamp": "2026-12-17T05:59:04.824Z"
+}
