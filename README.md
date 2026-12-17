@@ -20,12 +20,12 @@
   <tbody>
     <tr>
       <td><b>🎯 Apna College Sheet</b></td>
-      <td align="center"><code>61</code></td>
+      <td align="center"><code>62</code></td>
       <td align="center"><code>375</code></td>
-      <td><code>███░░░░░░░░░░░░░░░</code> <b>16.3%</b></td>
+      <td><code>███░░░░░░░░░░░░░░░</code> <b>16.5%</b></td>
       <td rowspan="3" align="center" valign="middle">
         <a href="#-topic-summary">
-          <img src=".github/assets/total_solved_173.svg" alt="Total Solved: 173 Problems" width="165" />
+          <img src=".github/assets/total_solved_174.svg" alt="Total Solved: 174 Problems" width="165" />
         </a>
       </td>
     </tr>
@@ -37,7 +37,7 @@
     </tr>
     <tr>
       <td><b>🔥 Total Solved in Repo</b></td>
-      <td align="center"><code>173</code></td>
+      <td align="center"><code>174</code></td>
       <td align="center">-</td>
       <td><b>All Platforms</b></td>
     </tr>
@@ -60,7 +60,7 @@
 | **Greedy** | `0` | `22` | `░░░░░░░░░░░░░░░` 0.0% | [View](#greedy) |
 | **Binary Trees** | `0` | `33` | `░░░░░░░░░░░░░░░` 0.0% | [View](#binary-trees) |
 | **Binary Search Trees** | `0` | `21` | `░░░░░░░░░░░░░░░` 0.0% | [View](#binary-search-trees) |
-| **Heaps & Hashing** | `6` | `28` | `███░░░░░░░░░░░░` 21.4% | [View](#heaps-hashing) |
+| **Heaps & Hashing** | `7` | `28` | `████░░░░░░░░░░░` 25.0% | [View](#heaps-hashing) |
 | **Graphs** | `0` | `40` | `░░░░░░░░░░░░░░░` 0.0% | [View](#graphs) |
 | **Tries** | `0` | `6` | `░░░░░░░░░░░░░░░` 0.0% | [View](#tries) |
 | **Dynamic Programming** | `3` | `54` | `█░░░░░░░░░░░░░░` 5.6% | [View](#dynamic-programming) |
@@ -530,7 +530,7 @@
 </details>
 
 <details id="heaps-hashing">
-<summary><h3>📁 Heaps & Hashing — 6/28 Solved (21.4%)</h3></summary>
+<summary><h3>📁 Heaps & Hashing — 7/28 Solved (25.0%)</h3></summary>
 
 | Status | # | Problem | Companies | Notes / Remarks | Solution |
 | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -543,7 +543,7 @@
 | ⬜ | 238 | [Find the maximum repeating number in O(n) time and O(1) extra space](https://www.geeksforgeeks.org/find-the-maximum-repeating-number-in-ok-time/) | Accolite Amazon | - | - |
 | ⬜ | 239 | [K-th smallest element after removing some integers from natural numbers](https://www.geeksforgeeks.org/k-th-smallest-element-removing-integers-natural-numbers/) | ABCO Accolite Amazon Cisco Hike Microsoft Snapdeal VMWare Google Adobe | - | - |
 | ⬜ | 240 | [Find k closest elements to a given value](https://www.geeksforgeeks.org/find-k-closest-elements-given-value/) | Amazon OYO Rooms | - | - |
-| ⬜ | 241 | [K’th largest element in a stream](https://www.geeksforgeeks.org/kth-largest-element-in-a-stream/) | Amazon Cisco Hike OYO Rooms Walmart Microsoft Flipkart | - | - |
+| ✅ | 241 | [K’th largest element in a stream](https://www.geeksforgeeks.org/kth-largest-element-in-a-stream/) | Amazon Cisco Hike OYO Rooms Walmart Microsoft Flipkart | - | [GFG](Geeks%20For%20Geeks/Kth%20Largest%20in%20Stream) |
 | ⬜ | 242 | [Connect Ropes](https://www.geeksforgeeks.org/connect-n-ropes-minimum-cost/) | Amazoon + Oyo + Goldman Sachs | - | - |
 | ⬜ | 243 | [Cuckoo Hashing](https://www.geeksforgeeks.org/cuckoo-hashing/) | Amaxon | - | - |
 | ⬜ | 244 | [Itinerary from a List of Tickets](https://www.geeksforgeeks.org/find-itinerary-from-a-given-list-of-tickets/) | Microsoft + Ola + eBay | - | - |
