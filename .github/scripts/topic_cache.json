@@ -1,0 +1,1580 @@
+{
+  "leetcode": {
+    "find-numbers-with-even-number-of-digits": {
+      "frontendId": "1295",
+      "title": "Find Numbers with Even Number of Digits",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Math"
+      ]
+    },
+    "maximum-nesting-depth-of-two-valid-parentheses-strings": {
+      "frontendId": "1111",
+      "title": "Maximum Nesting Depth of Two Valid Parentheses Strings",
+      "difficulty": "Medium",
+      "tags": [
+        "String",
+        "Stack",
+        "Bracket Sequences"
+      ]
+    },
+    "minimum-difference-between-highest-and-lowest-of-k-scores": {
+      "frontendId": "1984",
+      "title": "Minimum Difference Between Highest and Lowest of K Scores",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Sliding Window",
+        "Sorting"
+      ]
+    },
+    "best-time-to-buy-and-sell-stock": {
+      "frontendId": "121",
+      "title": "Best Time to Buy and Sell Stock",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Dynamic Programming"
+      ]
+    },
+    "subtract-the-product-and-sum-of-digits-of-an-integer": {
+      "frontendId": "1281",
+      "title": "Subtract the Product and Sum of Digits of an Integer",
+      "difficulty": "Easy",
+      "tags": [
+        "Math"
+      ]
+    },
+    "smallest-string-with-swaps": {
+      "frontendId": "1202",
+      "title": "Smallest String With Swaps",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Union-Find",
+        "Sorting"
+      ]
+    },
+    "product-of-the-last-k-numbers": {
+      "frontendId": "1352",
+      "title": "Product of the Last K Numbers",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Math",
+        "Design",
+        "Data Stream",
+        "Prefix Sum"
+      ]
+    },
+    "apply-discount-every-n-orders": {
+      "frontendId": "1357",
+      "title": "Apply Discount Every n Orders",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Design"
+      ]
+    },
+    "longest-common-prefix": {
+      "frontendId": "14",
+      "title": "Longest Common Prefix",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "String",
+        "Trie"
+      ]
+    },
+    "find-the-distance-value-between-two-arrays": {
+      "frontendId": "1385",
+      "title": "Find the Distance Value Between Two Arrays",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Binary Search",
+        "Sorting"
+      ]
+    },
+    "linked-list-cycle": {
+      "frontendId": "141",
+      "title": "Linked List Cycle",
+      "difficulty": "Easy",
+      "tags": [
+        "Hash Table",
+        "Linked List",
+        "Two Pointers",
+        "Floyd's Cycle Finding Algorithm"
+      ]
+    },
+    "reorder-list": {
+      "frontendId": "143",
+      "title": "Reorder List",
+      "difficulty": "Medium",
+      "tags": [
+        "Linked List",
+        "Two Pointers",
+        "Stack",
+        "Recursion"
+      ]
+    },
+    "3sum": {
+      "frontendId": "15",
+      "title": "3Sum",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ]
+    },
+    "running-sum-of-1d-array": {
+      "frontendId": "1480",
+      "title": "Running Sum of 1d Array",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Prefix Sum"
+      ]
+    },
+    "circle-and-rectangle-overlapping": {
+      "frontendId": "1401",
+      "title": "Circle and Rectangle Overlapping",
+      "difficulty": "Medium",
+      "tags": [
+        "Math",
+        "Geometry"
+      ]
+    },
+    "maximum-product-subarray": {
+      "frontendId": "152",
+      "title": "Maximum Product Subarray",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Dynamic Programming"
+      ]
+    },
+    "kth-missing-positive-number": {
+      "frontendId": "1539",
+      "title": "Kth Missing Positive Number",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Binary Search"
+      ]
+    },
+    "maximum-number-of-vowels-in-a-substring-of-given-length": {
+      "frontendId": "1456",
+      "title": "Maximum Number of Vowels in a Substring of Given Length",
+      "difficulty": "Medium",
+      "tags": [
+        "String",
+        "Sliding Window"
+      ]
+    },
+    "two-sum": {
+      "frontendId": "1",
+      "title": "Two Sum",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Hash Table"
+      ]
+    },
+    "count-servers-that-communicate": {
+      "frontendId": "1267",
+      "title": "Count Servers that Communicate",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Union-Find",
+        "Matrix",
+        "Counting"
+      ]
+    },
+    "roman-to-integer": {
+      "frontendId": "13",
+      "title": "Roman to Integer",
+      "difficulty": "Easy",
+      "tags": [
+        "Hash Table",
+        "Math",
+        "String"
+      ]
+    },
+    "fibonacci-number": {
+      "frontendId": "509",
+      "title": "Fibonacci Number",
+      "difficulty": "Easy",
+      "tags": [
+        "Math",
+        "Dynamic Programming",
+        "Recursion",
+        "Memoization"
+      ]
+    },
+    "intersection-of-two-linked-lists": {
+      "frontendId": "160",
+      "title": "Intersection of Two Linked Lists",
+      "difficulty": "Easy",
+      "tags": [
+        "Hash Table",
+        "Linked List",
+        "Two Pointers"
+      ]
+    },
+    "valid-palindrome": {
+      "frontendId": "125",
+      "title": "Valid Palindrome",
+      "difficulty": "Easy",
+      "tags": [
+        "Two Pointers",
+        "String"
+      ]
+    },
+    "ugly-number-iii": {
+      "frontendId": "1201",
+      "title": "Ugly Number III",
+      "difficulty": "Medium",
+      "tags": [
+        "Math",
+        "Binary Search",
+        "Combinatorics",
+        "Number Theory",
+        "Least Common Multiple",
+        "Euclidean Algorithm",
+        "Greatest Common Divisor",
+        "Inclusion-Exclusion Principle"
+      ]
+    },
+    "majority-element": {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Divide and Conquer",
+        "Sorting",
+        "Counting",
+        "Boyer\u2013Moore Majority Vote Algorithm"
+      ]
+    },
+    "letter-combinations-of-a-phone-number": {
+      "frontendId": "17",
+      "title": "Letter Combinations of a Phone Number",
+      "difficulty": "Medium",
+      "tags": [
+        "Hash Table",
+        "String",
+        "Backtracking"
+      ]
+    },
+    "number-of-sets-of-k-non-overlapping-line-segments": {
+      "frontendId": "1621",
+      "title": "Number of Sets of K Non-Overlapping Line Segments",
+      "difficulty": "Medium",
+      "tags": [
+        "Math",
+        "Dynamic Programming",
+        "Combinatorics",
+        "Prefix Sum"
+      ]
+    },
+    "minimum-operations-to-reduce-x-to-zero": {
+      "frontendId": "1658",
+      "title": "Minimum Operations to Reduce X to Zero",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Binary Search",
+        "Sliding Window",
+        "Prefix Sum"
+      ]
+    },
+    "replace-all-digits-with-characters": {
+      "frontendId": "1844",
+      "title": "Replace All Digits with Characters",
+      "difficulty": "Easy",
+      "tags": [
+        "String"
+      ]
+    },
+    "remove-nth-node-from-end-of-list": {
+      "frontendId": "19",
+      "title": "Remove Nth Node From End of List",
+      "difficulty": "Medium",
+      "tags": [
+        "Linked List",
+        "Two Pointers"
+      ]
+    },
+    "house-robber": {
+      "frontendId": "198",
+      "title": "House Robber",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Dynamic Programming"
+      ]
+    },
+    "egg-drop-with-2-eggs-and-n-floors": {
+      "frontendId": "1884",
+      "title": "Egg Drop With 2 Eggs and N Floors",
+      "difficulty": "Medium",
+      "tags": [
+        "Math",
+        "Dynamic Programming"
+      ]
+    },
+    "linked-list-cycle-ii": {
+      "frontendId": "142",
+      "title": "Linked List Cycle II",
+      "difficulty": "Medium",
+      "tags": [
+        "Hash Table",
+        "Linked List",
+        "Two Pointers",
+        "Floyd's Cycle Finding Algorithm"
+      ]
+    },
+    "add-two-numbers": {
+      "frontendId": "2",
+      "title": "Add Two Numbers",
+      "difficulty": "Medium",
+      "tags": [
+        "Linked List",
+        "Math",
+        "Recursion"
+      ]
+    },
+    "valid-parentheses": {
+      "frontendId": "20",
+      "title": "Valid Parentheses",
+      "difficulty": "Easy",
+      "tags": [
+        "String",
+        "Stack",
+        "Bracket Sequences"
+      ]
+    },
+    "remove-linked-list-elements": {
+      "frontendId": "203",
+      "title": "Remove Linked List Elements",
+      "difficulty": "Easy",
+      "tags": [
+        "Linked List",
+        "Recursion"
+      ]
+    },
+    "happy-number": {
+      "frontendId": "202",
+      "title": "Happy Number",
+      "difficulty": "Easy",
+      "tags": [
+        "Hash Table",
+        "Math",
+        "Two Pointers",
+        "Floyd's Cycle Finding Algorithm"
+      ]
+    },
+    "reverse-linked-list": {
+      "frontendId": "206",
+      "title": "Reverse Linked List",
+      "difficulty": "Easy",
+      "tags": [
+        "Linked List",
+        "Recursion"
+      ]
+    },
+    "count-primes": {
+      "frontendId": "204",
+      "title": "Count Primes",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Math",
+        "Enumeration",
+        "Number Theory",
+        "Primality Test",
+        "Sieve Theory",
+        "Prime Number Sieve"
+      ]
+    },
+    "merge-two-sorted-lists": {
+      "frontendId": "21",
+      "title": "Merge Two Sorted Lists",
+      "difficulty": "Easy",
+      "tags": [
+        "Linked List",
+        "Recursion"
+      ]
+    },
+    "kth-largest-element-in-an-array": {
+      "frontendId": "215",
+      "title": "Kth Largest Element in an Array",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Divide and Conquer",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Quickselect"
+      ]
+    },
+    "check-if-all-as-appears-before-all-bs": {
+      "frontendId": "2124",
+      "title": "Check if All A's Appears Before All B's",
+      "difficulty": "Easy",
+      "tags": [
+        "String"
+      ]
+    },
+    "count-elements-with-strictly-smaller-and-greater-elements": {
+      "frontendId": "2148",
+      "title": "Count Elements With Strictly Smaller and Greater Elements ",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Sorting",
+        "Counting"
+      ]
+    },
+    "contains-duplicate": {
+      "frontendId": "217",
+      "title": "Contains Duplicate",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Sorting"
+      ]
+    },
+    "generate-parentheses": {
+      "frontendId": "22",
+      "title": "Generate Parentheses",
+      "difficulty": "Medium",
+      "tags": [
+        "String",
+        "Dynamic Programming",
+        "Backtracking",
+        "Bracket Sequences"
+      ]
+    },
+    "count-nodes-equal-to-average-of-subtree": {
+      "frontendId": "2265",
+      "title": "Count Nodes Equal to Average of Subtree",
+      "difficulty": "Medium",
+      "tags": [
+        "Tree",
+        "Depth-First Search",
+        "Binary Tree"
+      ]
+    },
+    "replace-elements-in-an-array": {
+      "frontendId": "2295",
+      "title": "Replace Elements in an Array",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Simulation"
+      ]
+    },
+    "delete-node-in-a-linked-list": {
+      "frontendId": "237",
+      "title": "Delete Node in a Linked List",
+      "difficulty": "Medium",
+      "tags": [
+        "Linked List"
+      ]
+    },
+    "product-of-array-except-self": {
+      "frontendId": "238",
+      "title": "Product of Array Except Self",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Prefix Sum"
+      ]
+    },
+    "minimum-recolors-to-get-k-consecutive-black-blocks": {
+      "frontendId": "2379",
+      "title": "Minimum Recolors to Get K Consecutive Black Blocks",
+      "difficulty": "Easy",
+      "tags": [
+        "String",
+        "Sliding Window"
+      ]
+    },
+    "valid-anagram": {
+      "frontendId": "242",
+      "title": "Valid Anagram",
+      "difficulty": "Easy",
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sorting"
+      ]
+    },
+    "sliding-window-maximum": {
+      "frontendId": "239",
+      "title": "Sliding Window Maximum",
+      "difficulty": "Hard",
+      "tags": [
+        "Array",
+        "Queue",
+        "Sliding Window",
+        "Heap (Priority Queue)",
+        "Monotonic Queue",
+        "Range Minimum/Maximum Query"
+      ]
+    },
+    "swap-nodes-in-pairs": {
+      "frontendId": "24",
+      "title": "Swap Nodes in Pairs",
+      "difficulty": "Medium",
+      "tags": [
+        "Linked List",
+        "Recursion"
+      ]
+    },
+    "remove-nodes-from-linked-list": {
+      "frontendId": "2487",
+      "title": "Remove Nodes From Linked List",
+      "difficulty": "Medium",
+      "tags": [
+        "Linked List",
+        "Stack",
+        "Recursion",
+        "Monotonic Stack"
+      ]
+    },
+    "matrix-diagonal-sum": {
+      "frontendId": "1572",
+      "title": "Matrix Diagonal Sum",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Matrix"
+      ]
+    },
+    "add-digits": {
+      "frontendId": "258",
+      "title": "Add Digits",
+      "difficulty": "Easy",
+      "tags": [
+        "Math",
+        "Simulation",
+        "Number Theory"
+      ]
+    },
+    "count-the-digits-that-divide-a-number": {
+      "frontendId": "2520",
+      "title": "Count the Digits That Divide a Number",
+      "difficulty": "Easy",
+      "tags": [
+        "Math"
+      ]
+    },
+    "longest-substring-without-repeating-characters": {
+      "frontendId": "3",
+      "title": "Longest Substring Without Repeating Characters",
+      "difficulty": "Medium",
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ]
+    },
+    "find-the-index-of-the-first-occurrence-in-a-string": {
+      "frontendId": "28",
+      "title": "Find the Index of the First Occurrence in a String",
+      "difficulty": "Easy",
+      "tags": [
+        "Two Pointers",
+        "String",
+        "String Matching",
+        "Z Algorithm",
+        "Knuth\u2013Morris\u2013Pratt Algorithm",
+        "Boyer\u2013Moore String-Search Algorithm"
+      ]
+    },
+    "count-elements-with-maximum-frequency": {
+      "frontendId": "3005",
+      "title": "Count Elements With Maximum Frequency",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Counting"
+      ]
+    },
+    "range-sum-query-immutable": {
+      "frontendId": "303",
+      "title": "Range Sum Query - Immutable",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Design",
+        "Prefix Sum"
+      ]
+    },
+    "next-permutation": {
+      "frontendId": "31",
+      "title": "Next Permutation",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Two Pointers"
+      ]
+    },
+    "find-occurrences-of-an-element-in-an-array": {
+      "frontendId": "3159",
+      "title": "Find Occurrences of an Element in an Array",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Hash Table"
+      ]
+    },
+    "search-in-rotated-sorted-array": {
+      "frontendId": "33",
+      "title": "Search in Rotated Sorted Array",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Binary Search"
+      ]
+    },
+    "stone-removal-game": {
+      "frontendId": "3360",
+      "title": "Stone Removal Game",
+      "difficulty": "Easy",
+      "tags": [
+        "Math",
+        "Simulation"
+      ]
+    },
+    "maximum-subarray-with-equal-products": {
+      "frontendId": "3411",
+      "title": "Maximum Subarray With Equal Products",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Math",
+        "Sliding Window",
+        "Enumeration",
+        "Number Theory"
+      ]
+    },
+    "minimum-number-of-food-buckets-to-feed-the-hamsters": {
+      "frontendId": "2086",
+      "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+      "difficulty": "Medium",
+      "tags": [
+        "String",
+        "Dynamic Programming",
+        "Greedy"
+      ]
+    },
+    "find-subtree-sizes-after-changes": {
+      "frontendId": "3331",
+      "title": "Find Subtree Sizes After Changes",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Tree",
+        "Depth-First Search"
+      ]
+    },
+    "top-k-frequent-elements": {
+      "frontendId": "347",
+      "title": "Top K Frequent Elements",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Divide and Conquer",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Bucket Sort",
+        "Counting",
+        "Quickselect"
+      ]
+    },
+    "resulting-string-after-adjacent-removals": {
+      "frontendId": "3561",
+      "title": "Resulting String After Adjacent Removals",
+      "difficulty": "Medium",
+      "tags": [
+        "String",
+        "Stack",
+        "Simulation"
+      ]
+    },
+    "twisted-mirror-path-count": {
+      "frontendId": "3665",
+      "title": "Twisted Mirror Path Count",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Dynamic Programming",
+        "Matrix"
+      ]
+    },
+    "unique-3-digit-even-numbers": {
+      "frontendId": "3483",
+      "title": "Unique 3-Digit Even Numbers",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Recursion",
+        "Enumeration"
+      ]
+    },
+    "find-x-value-of-array-i": {
+      "frontendId": "3524",
+      "title": "Find X Value of Array I",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Math",
+        "Dynamic Programming"
+      ]
+    },
+    "reverse-degree-of-a-string": {
+      "frontendId": "3498",
+      "title": "Reverse Degree of a String",
+      "difficulty": "Easy",
+      "tags": [
+        "String",
+        "Simulation"
+      ]
+    },
+    "minimum-operations-to-sort-a-string": {
+      "frontendId": "3863",
+      "title": "Minimum Operations to Sort a String",
+      "difficulty": "Medium",
+      "tags": [
+        "String"
+      ]
+    },
+    "smallest-index-with-digit-sum-equal-to-index": {
+      "frontendId": "3550",
+      "title": "Smallest Index With Digit Sum Equal to Index",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Math"
+      ]
+    },
+    "minimum-xor-path-in-a-grid": {
+      "frontendId": "3882",
+      "title": "Minimum XOR Path in a Grid",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Dynamic Programming",
+        "Bit Manipulation",
+        "Matrix"
+      ]
+    },
+    "first-matching-character-from-both-ends": {
+      "frontendId": "3884",
+      "title": "First Matching Character From Both Ends",
+      "difficulty": "Easy",
+      "tags": [
+        "Two Pointers",
+        "String"
+      ]
+    },
+    "maximum-number-of-items-from-sale-ii": {
+      "frontendId": "3947",
+      "title": "Maximum Number of Items From Sale II",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Greedy",
+        "Sorting",
+        "Heap (Priority Queue)"
+      ]
+    },
+    "count-days-spent-together": {
+      "frontendId": "2409",
+      "title": "Count Days Spent Together",
+      "difficulty": "Easy",
+      "tags": [
+        "Math",
+        "String"
+      ]
+    },
+    "median-of-two-sorted-arrays": {
+      "frontendId": "4",
+      "title": "Median of Two Sorted Arrays",
+      "difficulty": "Hard",
+      "tags": [
+        "Array",
+        "Binary Search",
+        "Divide and Conquer"
+      ]
+    },
+    "trapping-rain-water": {
+      "frontendId": "42",
+      "title": "Trapping Rain Water",
+      "difficulty": "Hard",
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Dynamic Programming",
+        "Stack",
+        "Monotonic Stack"
+      ]
+    },
+    "count-commas-in-range-ii": {
+      "frontendId": "3871",
+      "title": "Count Commas in Range II",
+      "difficulty": "Medium",
+      "tags": [
+        "Math"
+      ]
+    },
+    "shortest-path-with-at-most-k-consecutive-identical-characters": {
+      "frontendId": "3970",
+      "title": "Shortest Path With At Most K Consecutive Identical Characters",
+      "difficulty": "Medium",
+      "tags": [
+        "String",
+        "Graph Theory",
+        "Heap (Priority Queue)",
+        "Shortest Path"
+      ]
+    },
+    "find-all-duplicates-in-an-array": {
+      "frontendId": "442",
+      "title": "Find All Duplicates in an Array",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Sorting"
+      ]
+    },
+    "nim-game": {
+      "frontendId": "292",
+      "title": "Nim Game",
+      "difficulty": "Easy",
+      "tags": [
+        "Math",
+        "Brainteaser",
+        "Minimax",
+        "Game Theory",
+        "Nim Game",
+        "Impartial Game"
+      ]
+    },
+    "poor-pigs": {
+      "frontendId": "458",
+      "title": "Poor Pigs",
+      "difficulty": "Hard",
+      "tags": [
+        "Math",
+        "Dynamic Programming",
+        "Combinatorics"
+      ]
+    },
+    "diagonal-traverse": {
+      "frontendId": "498",
+      "title": "Diagonal Traverse",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Matrix",
+        "Simulation"
+      ]
+    },
+    "contiguous-array": {
+      "frontendId": "525",
+      "title": "Contiguous Array",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Prefix Sum"
+      ]
+    },
+    "spiral-matrix": {
+      "frontendId": "54",
+      "title": "Spiral Matrix",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Matrix",
+        "Simulation"
+      ]
+    },
+    "single-element-in-a-sorted-array": {
+      "frontendId": "540",
+      "title": "Single Element in a Sorted Array",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Binary Search"
+      ]
+    },
+    "subarray-sum-equals-k": {
+      "frontendId": "560",
+      "title": "Subarray Sum Equals K",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Prefix Sum"
+      ]
+    },
+    "sum-of-square-numbers": {
+      "frontendId": "633",
+      "title": "Sum of Square Numbers",
+      "difficulty": "Medium",
+      "tags": [
+        "Math",
+        "Two Pointers",
+        "Binary Search"
+      ]
+    },
+    "zigzag-conversion": {
+      "frontendId": "6",
+      "title": "Zigzag Conversion",
+      "difficulty": "Medium",
+      "tags": [
+        "String"
+      ]
+    },
+    "maximum-average-subarray-i": {
+      "frontendId": "643",
+      "title": "Maximum Average Subarray I",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Sliding Window"
+      ]
+    },
+    "set-mismatch": {
+      "frontendId": "645",
+      "title": "Set Mismatch",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Bit Manipulation",
+        "Sorting"
+      ]
+    },
+    "maximum-number-of-items-from-sale-i": {
+      "frontendId": "3946",
+      "title": "Maximum Number of Items From Sale I",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Dynamic Programming",
+        "Greedy"
+      ]
+    },
+    "palindromic-substrings": {
+      "frontendId": "647",
+      "title": "Palindromic Substrings",
+      "difficulty": "Medium",
+      "tags": [
+        "Two Pointers",
+        "String",
+        "Dynamic Programming"
+      ]
+    },
+    "count-commas-in-range": {
+      "frontendId": "3870",
+      "title": "Count Commas in Range",
+      "difficulty": "Easy",
+      "tags": [
+        "Math"
+      ]
+    },
+    "longest-repeating-character-replacement": {
+      "frontendId": "424",
+      "title": "Longest Repeating Character Replacement",
+      "difficulty": "Medium",
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ]
+    },
+    "find-k-closest-elements": {
+      "frontendId": "658",
+      "title": "Find K Closest Elements",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Binary Search",
+        "Sliding Window",
+        "Sorting",
+        "Heap (Priority Queue)"
+      ]
+    },
+    "plus-one": {
+      "frontendId": "66",
+      "title": "Plus One",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Math"
+      ]
+    },
+    "group-anagrams": {
+      "frontendId": "49",
+      "title": "Group Anagrams",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Sorting"
+      ]
+    },
+    "reverse-integer": {
+      "frontendId": "7",
+      "title": "Reverse Integer",
+      "difficulty": "Medium",
+      "tags": [
+        "Math"
+      ]
+    },
+    "simplify-path": {
+      "frontendId": "71",
+      "title": "Simplify Path",
+      "difficulty": "Medium",
+      "tags": [
+        "String",
+        "Stack"
+      ]
+    },
+    "design-linked-list": {
+      "frontendId": "707",
+      "title": "Design Linked List",
+      "difficulty": "Medium",
+      "tags": [
+        "Linked List",
+        "Design"
+      ]
+    },
+    "climbing-stairs": {
+      "frontendId": "70",
+      "title": "Climbing Stairs",
+      "difficulty": "Easy",
+      "tags": [
+        "Math",
+        "Dynamic Programming",
+        "Memoization"
+      ]
+    },
+    "find-pivot-index": {
+      "frontendId": "724",
+      "title": "Find Pivot Index",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Prefix Sum"
+      ]
+    },
+    "set-matrix-zeroes": {
+      "frontendId": "73",
+      "title": "Set Matrix Zeroes",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Matrix"
+      ]
+    },
+    "longest-palindromic-substring": {
+      "frontendId": "5",
+      "title": "Longest Palindromic Substring",
+      "difficulty": "Medium",
+      "tags": [
+        "Two Pointers",
+        "String",
+        "Dynamic Programming",
+        "Manacher"
+      ]
+    },
+    "maximum-subarray": {
+      "frontendId": "53",
+      "title": "Maximum Subarray",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Divide and Conquer",
+        "Dynamic Programming"
+      ]
+    },
+    "powx-n": {
+      "frontendId": "50",
+      "title": "Pow(x, n)",
+      "difficulty": "Medium",
+      "tags": [
+        "Math",
+        "Recursion"
+      ]
+    },
+    "subsets": {
+      "frontendId": "78",
+      "title": "Subsets",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Backtracking",
+        "Bit Manipulation"
+      ]
+    },
+    "daily-temperatures": {
+      "frontendId": "739",
+      "title": "Daily Temperatures",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Stack",
+        "Monotonic Stack"
+      ]
+    },
+    "rotate-string": {
+      "frontendId": "796",
+      "title": "Rotate String",
+      "difficulty": "Easy",
+      "tags": [
+        "String",
+        "String Matching"
+      ]
+    },
+    "remove-duplicates-from-sorted-list": {
+      "frontendId": "83",
+      "title": "Remove Duplicates from Sorted List",
+      "difficulty": "Easy",
+      "tags": [
+        "Linked List"
+      ]
+    },
+    "advantage-shuffle": {
+      "frontendId": "870",
+      "title": "Advantage Shuffle",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Greedy",
+        "Sorting"
+      ]
+    },
+    "middle-of-the-linked-list": {
+      "frontendId": "876",
+      "title": "Middle of the Linked List",
+      "difficulty": "Easy",
+      "tags": [
+        "Linked List",
+        "Two Pointers"
+      ]
+    },
+    "distinct-subsequences-ii": {
+      "frontendId": "940",
+      "title": "Distinct Subsequences II",
+      "difficulty": "Hard",
+      "tags": [
+        "String",
+        "Dynamic Programming"
+      ]
+    },
+    "sort-an-array": {
+      "frontendId": "912",
+      "title": "Sort an Array",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Divide and Conquer",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Merge Sort",
+        "Bucket Sort",
+        "Radix Sort",
+        "Counting Sort"
+      ]
+    }
+  },
+  "gfg": {
+    "introduction-to-linked-list": {
+      "name": "Array to Linked List",
+      "difficulty": "Easy",
+      "tags": [
+        "Linked List"
+      ]
+    },
+    "check-if-an-array-is-sorted0701": {
+      "name": "Check Sorted Array",
+      "difficulty": "Easy",
+      "tags": [
+        "Arrays",
+        "Sorting"
+      ]
+    },
+    "chocolate-distribution-problem3825": {
+      "name": "Chocolate Distribution Problem",
+      "difficulty": "Easy",
+      "tags": [
+        "Sorting"
+      ]
+    },
+    "count-total-digits-in-a-number": {
+      "name": "Count Digits in Number",
+      "difficulty": "Easy",
+      "tags": [
+        "Recursion"
+      ]
+    },
+    "count-odd-even": {
+      "name": "Count Odd and Even",
+      "difficulty": "Basic",
+      "tags": [
+        "Arrays"
+      ]
+    },
+    "decision-making": {
+      "name": "Decision Making",
+      "difficulty": "Basic",
+      "tags": [
+        "Java",
+        "CPP",
+        "python-conditionals",
+        "python",
+        "JavaScript",
+        "C#"
+      ]
+    },
+    "delete-alternate-nodes": {
+      "name": "Delete Alternate Nodes",
+      "difficulty": "Easy",
+      "tags": [
+        "Linked List"
+      ]
+    },
+    "delete-without-head-pointer": {
+      "name": "Delete Node Without Linked List Head",
+      "difficulty": "Medium",
+      "tags": [
+        "Linked List"
+      ]
+    },
+    "delete-nodes-having-greater-value-on-right": {
+      "name": "Delete Nodes with Greater on Right",
+      "difficulty": "Medium",
+      "tags": [
+        "Linked List"
+      ]
+    },
+    "factorial5739": {
+      "name": "Factorial",
+      "difficulty": "Basic",
+      "tags": [
+        "Mathematics"
+      ]
+    },
+    "binary-search-1587115620": {
+      "name": "First Occurrence in Sorted",
+      "difficulty": "Easy",
+      "tags": [
+        "Arrays",
+        "Searching",
+        "Divide and Conquer"
+      ]
+    },
+    "occurence-of-an-integer-in-a-linked-list": {
+      "name": "Frequency in Linked List",
+      "difficulty": "Easy",
+      "tags": [
+        "Linked List"
+      ]
+    },
+    "find-the-frequency": {
+      "name": "Frequency of Element",
+      "difficulty": "Easy",
+      "tags": [
+        "STL"
+      ]
+    },
+    "friends-pairing-problem5425": {
+      "name": "Friends Pairing Problem",
+      "difficulty": "Medium",
+      "tags": [
+        "Modular Arithmetic",
+        "Recursion"
+      ]
+    },
+    "heap-sort": {
+      "name": "Heap Sort",
+      "difficulty": "Medium",
+      "tags": [
+        "Sorting",
+        "Heap"
+      ]
+    },
+    "intersection-point-in-y-shapped-linked-lists": {
+      "name": "Intersection in Y Shaped Lists",
+      "difficulty": "Medium",
+      "tags": [
+        "Linked List"
+      ]
+    },
+    "k-closest-elements3619": {
+      "name": "K Closest in Sorted Array",
+      "difficulty": "Medium",
+      "tags": [
+        "Arrays",
+        "Binary Search",
+        "STL",
+        "Priority Queue"
+      ]
+    },
+    "k-th-missing-element-in-natural-numbers": {
+      "name": "K-th Missing in Natural Numbers",
+      "difficulty": "Medium",
+      "tags": [
+        "Arrays",
+        "Sorting"
+      ]
+    },
+    "kth-largest-element-in-a-stream2220": {
+      "name": "Kth Largest in Stream",
+      "difficulty": "Medium",
+      "tags": [
+        "Heap"
+      ]
+    },
+    "kth-smallest-element5635": {
+      "name": "Kth Smallest",
+      "difficulty": "Medium",
+      "tags": [
+        "Arrays",
+        "Searching",
+        "Sorting"
+      ]
+    },
+    "largest-element-in-array4009": {
+      "name": "Largest in Array",
+      "difficulty": "Basic",
+      "tags": [
+        "Arrays"
+      ]
+    },
+    "linked-list-in-zig-zag-fashion": {
+      "name": "Linked List in Zig-Zag fashion",
+      "difficulty": "Medium",
+      "tags": [
+        "Linked List"
+      ]
+    },
+    "find-minimum-and-maximum-element-in-an-array4428": {
+      "name": "Min and Max in Array",
+      "difficulty": "Basic",
+      "tags": [
+        "Arrays"
+      ]
+    },
+    "maximum-repeating-number4858": {
+      "name": "Most Frequent in a Limited Range Array",
+      "difficulty": "Easy",
+      "tags": [
+        "Arrays",
+        "Hash"
+      ]
+    },
+    "multiply-two-linked-lists": {
+      "name": "Multiply Two Linked Lists",
+      "difficulty": "Hard",
+      "tags": [
+        "Linked List",
+        "Modular Arithmetic"
+      ]
+    },
+    "next-larger-element-1587115620": {
+      "name": "Next Greater Element",
+      "difficulty": "Medium",
+      "tags": [
+        "Stack"
+      ]
+    },
+    "next-permutation5226": {
+      "name": "Next Permutation",
+      "difficulty": "Medium",
+      "tags": [
+        "Arrays",
+        "permutation",
+        "constructive algo"
+      ]
+    },
+    "fibonacci-using-recursion": {
+      "name": "Nth Fibonacci Using Recursion",
+      "difficulty": "Basic",
+      "tags": [
+        "Recursion"
+      ]
+    },
+    "perfect-arrays4645": {
+      "name": "Palindrome Array",
+      "difficulty": "Basic",
+      "tags": [
+        "Arrays"
+      ]
+    },
+    "palindrome0746": {
+      "name": "Palindrome Number",
+      "difficulty": "Easy",
+      "tags": [
+        "palindrome"
+      ]
+    },
+    "permutations-in-array1747": {
+      "name": "Permute Arrays for Sum Threshold",
+      "difficulty": "Easy",
+      "tags": [
+        "Arrays",
+        "Sorting"
+      ]
+    },
+    "power-using-recursion": {
+      "name": "Power Using Recursion",
+      "difficulty": "Basic",
+      "tags": [
+        "Recursion"
+      ]
+    },
+    "prime-number2314": {
+      "name": "Prime Number",
+      "difficulty": "Easy",
+      "tags": [
+        "Mathematics",
+        "Prime Number"
+      ]
+    },
+    "print-gfg-n-times": {
+      "name": "Print GFG n times",
+      "difficulty": "Basic",
+      "tags": [
+        "CPP",
+        "Java",
+        "python",
+        "JavaScript",
+        "C#",
+        "C"
+      ]
+    },
+    "remove-duplicates-from-an-unsorted-linked-list": {
+      "name": "Remove Duplicates from Linked List",
+      "difficulty": "Easy",
+      "tags": [
+        "Linked List"
+      ]
+    },
+    "remove-duplicates-from-a-sorted-doubly-linked-list": {
+      "name": "Remove duplicates from a sorted DLL",
+      "difficulty": "Easy",
+      "tags": [
+        "Linked List"
+      ]
+    },
+    "reverse-an-array": {
+      "name": "Reverse Array",
+      "difficulty": "Easy",
+      "tags": [
+        "Arrays"
+      ]
+    },
+    "reverse-a-doubly-linked-list": {
+      "name": "Reverse a Doubly Linked List",
+      "difficulty": "Easy",
+      "tags": [
+        "Doubly Linked List"
+      ]
+    },
+    "cyclically-rotate-an-array-by-one2614": {
+      "name": "Rotate Array by One",
+      "difficulty": "Basic",
+      "tags": [
+        "Arrays",
+        "implementation"
+      ]
+    },
+    "given-a-linked-list-of-0s-1s-and-2s-sort-it": {
+      "name": "Sort Llinked List of 0s, 1s and 2s",
+      "difficulty": "Medium",
+      "tags": [
+        "Linked List"
+      ]
+    },
+    "remove-all-duplicates-from-a-given-string4321": {
+      "name": "String Duplicates Removal",
+      "difficulty": "Easy",
+      "tags": [
+        "Arrays",
+        "Strings"
+      ]
+    },
+    "sum-of-digits1742": {
+      "name": "Sum Of Digits",
+      "difficulty": "Easy",
+      "tags": [
+        "Number Theory"
+      ]
+    },
+    "sum-all-array-elements": {
+      "name": "Sum of Array",
+      "difficulty": "Basic",
+      "tags": [
+        "Arrays"
+      ]
+    },
+    "reverse-coding2452": {
+      "name": "Sum of Natural Numbers",
+      "difficulty": "Basic",
+      "tags": [
+        "Mathematics"
+      ]
+    },
+    "toggle-case": {
+      "name": "Toggle Case",
+      "difficulty": "Easy",
+      "tags": [
+        "Strings"
+      ]
+    },
+    "k-largest-elements4206": {
+      "name": "k Largest Elements",
+      "difficulty": "Medium",
+      "tags": [
+        "Arrays",
+        "Sorting",
+        "Heap"
+      ]
+    }
+  }
+}

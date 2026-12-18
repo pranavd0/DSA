@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="176" viewBox="0 0 860 176" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="860" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#131924"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="topBar" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#2ea44f"/>
+      <stop offset="100%" stop-color="#ffa116"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="858" height="174" rx="14" fill="url(#bg)" stroke="#30363d" stroke-width="1.5"/>
+  <path d="M15 1.5H845C852.456 1.5 858.5 7.54416 858.5 15V6H1.5V15C1.5 7.54416 7.54416 1.5 15 1.5Z" fill="url(#topBar)"/>
+
+  <rect x="30" y="24" width="290" height="24" rx="12" fill="#1f2937" stroke="#374151" stroke-width="1"/>
+  <circle cx="44" cy="36" r="4" fill="#34d399"/>
+  <text x="55" y="40" fill="#e5e7eb" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.1">COMPETITIVE PROGRAMMING PORTFOLIO</text>
+
+  <text x="32" y="114" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="64" font-weight="800">174</text>
+  <text x="166" y="88" fill="#f3f4f6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="700">Total Questions Solved</text>
+  <text x="166" y="112" fill="#9ca3af" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500">Synced across LeetCode, GeeksforGeeks &amp; InterviewBit</text>
+
+  <text x="32" y="150" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600">AUTO-TRACKED VIA LEETSYNC · GEEKSYNC · GITHUB ACTIONS</text>
+
+  <!-- Right KPI summary chips -->
+  <rect x="612" y="28" width="218" height="36" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="628" y="51" fill="#9ca3af" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Solution Files</text>
+  <text x="814" y="52" text-anchor="end" fill="#38bdf8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="800">180</text>
+
+  <rect x="612" y="72" width="218" height="36" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="628" y="95" fill="#9ca3af" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600">DSA Parameters</text>
+  <text x="814" y="96" text-anchor="end" fill="#34d399" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="800">18</text>
+
+  <rect x="612" y="116" width="218" height="36" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="628" y="139" fill="#9ca3af" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Languages Used</text>
+  <text x="814" y="140" text-anchor="end" fill="#ffa116" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="800">5</text>
+</svg>

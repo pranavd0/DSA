@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="84" viewBox="0 0 206 84" fill="none">
+  <rect x="1" y="1" width="204" height="82" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="1" y="12" width="4" height="60" rx="2" fill="#94a3b8"/>
+
+  <circle cx="19" cy="22" r="4" fill="#94a3b8"/>
+  <text x="29" y="26" fill="#e5e7eb" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700">Sorting</text>
+
+  <text x="16" y="57" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" font-weight="800">4</text>
+  <text x="56" y="55" fill="#9ca3af" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="500">problems</text>
+  <text x="192" y="56" text-anchor="end" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700">2.3%</text>
+
+  <rect x="15" y="68" width="176" height="4" rx="2" fill="#1f2937"/>
+  <rect x="15" y="68" width="12" height="4" rx="2" fill="#94a3b8"/>
+</svg>

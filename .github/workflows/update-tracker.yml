@@ -1,4 +1,4 @@
-name: Update Apna College 375 Tracker
+name: Update Competitive Programming Portfolio Tracker
 
 on:
   push:
@@ -8,6 +8,11 @@ on:
       - 'leetcode/**'
       - 'Geeks For Geeks/**'
       - 'InterviewBit/**'
+      - '1.Data_Structure_Implementation/**'
+      - '2.Data_Structures/**'
+      - '3.Algorithms/**'
+      - '4.Patterns/**'
+      - '6.Notes/**'
       - '.github/scripts/**'
   workflow_dispatch:
 
@@ -32,7 +37,7 @@ jobs:
         with:
           python-version: '3.x'
 
-      - name: Run Tracker Update Script
+      - name: Run Portfolio Tracker Update Script
         run: |
           python3 .github/scripts/update_tracker.py
 
@@ -40,11 +45,11 @@ jobs:
         run: |
           git config user.name "pranavd0"
           git config user.email "pranavdhawale2609@gmail.com"
-          git add -A README.md .github/assets/
+          git add -A README.md .github/assets/ .github/scripts/topic_cache.json
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "Update Apna College 375 tracker [skip ci]"
+            git commit -m "Update Competitive Programming portfolio tracker [skip ci]"
             git pull --rebase origin main
             git push origin main
           fi
