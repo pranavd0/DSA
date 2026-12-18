@@ -2,7 +2,7 @@
 
 # ⚡ Competitive-Programming
 
-<img src=".github/assets/hero_total_70153d77.svg" alt="Total Questions Solved: 174" width="100%" />
+<img src=".github/assets/hero_total_9e9acce8.svg" alt="Total Questions Solved: 174" width="100%" />
 
 </div>
 
@@ -11,9 +11,9 @@
 ## 🏆 Platform Highlights
 
 <p align="center">
-  <a href="#platform-leetcode"><img src=".github/assets/platform_leetcode_70153d77.svg" alt="LeetCode: 122" width="276" /></a>
-  <a href="#platform-geeksforgeeks"><img src=".github/assets/platform_gfg_70153d77.svg" alt="GeeksforGeeks: 51" width="276" /></a>
-  <a href="#platform-interviewbit"><img src=".github/assets/platform_interviewbit_70153d77.svg" alt="InterviewBit: 1" width="276" /></a>
+  <a href="#platform-leetcode"><img src=".github/assets/platform_leetcode_9e9acce8.svg" alt="LeetCode: 122" width="276" /></a>
+  <a href="#platform-geeksforgeeks"><img src=".github/assets/platform_gfg_9e9acce8.svg" alt="GeeksforGeeks: 51" width="276" /></a>
+  <a href="#platform-interviewbit"><img src=".github/assets/platform_interviewbit_9e9acce8.svg" alt="InterviewBit: 1" width="276" /></a>
 </p>
 
 ---
@@ -23,24 +23,24 @@
 > Programs grouped by primary algorithmic paradigm & data structure. Click any card to inspect its solved problems.
 
 <p align="center">
-  <a href="#topic-linked-list"><img src=".github/assets/param_linked-list_70153d77.svg" alt="Linked List: 27" width="206" /></a>
-  <a href="#topic-dynamic-programming"><img src=".github/assets/param_dynamic-programming_70153d77.svg" alt="Dynamic Programming: 20" width="206" /></a>
-  <a href="#topic-math-number-theory"><img src=".github/assets/param_math-number-theory_70153d77.svg" alt="Math &amp; Number Theory: 20" width="206" /></a>
-  <a href="#topic-hashing"><img src=".github/assets/param_hashing_70153d77.svg" alt="Hashing: 14" width="206" /></a>
-  <a href="#topic-sliding-window"><img src=".github/assets/param_sliding-window_70153d77.svg" alt="Sliding Window: 11" width="206" /></a>
-  <a href="#topic-strings"><img src=".github/assets/param_strings_70153d77.svg" alt="Strings: 10" width="206" /></a>
-  <a href="#topic-arrays"><img src=".github/assets/param_arrays_70153d77.svg" alt="Arrays: 9" width="206" /></a>
-  <a href="#topic-recursion-backtracking"><img src=".github/assets/param_recursion-backtracking_70153d77.svg" alt="Recursion &amp; Backtracking: 9" width="206" /></a>
-  <a href="#topic-binary-search"><img src=".github/assets/param_binary-search_70153d77.svg" alt="Binary Search: 8" width="206" /></a>
-  <a href="#topic-two-pointers"><img src=".github/assets/param_two-pointers_70153d77.svg" alt="Two Pointers: 8" width="206" /></a>
-  <a href="#topic-heap-priority-queue"><img src=".github/assets/param_heap-priority-queue_70153d77.svg" alt="Heap / Priority Queue: 7" width="206" /></a>
-  <a href="#topic-prefix-sum"><img src=".github/assets/param_prefix-sum_70153d77.svg" alt="Prefix Sum: 7" width="206" /></a>
-  <a href="#topic-stack-queue"><img src=".github/assets/param_stack-queue_70153d77.svg" alt="Stack &amp; Queue: 6" width="206" /></a>
-  <a href="#topic-trees-graphs"><img src=".github/assets/param_trees-graphs_70153d77.svg" alt="Trees &amp; Graphs: 6" width="206" /></a>
-  <a href="#topic-matrix-2d-arrays"><img src=".github/assets/param_matrix-2d-arrays_70153d77.svg" alt="Matrix / 2D Arrays: 4" width="206" /></a>
-  <a href="#topic-sorting"><img src=".github/assets/param_sorting_70153d77.svg" alt="Sorting: 4" width="206" /></a>
-  <a href="#topic-bit-manipulation"><img src=".github/assets/param_bit-manipulation_70153d77.svg" alt="Bit Manipulation: 2" width="206" /></a>
-  <a href="#topic-fundamentals-design"><img src=".github/assets/param_fundamentals-design_70153d77.svg" alt="Fundamentals &amp; Design: 2" width="206" /></a>
+  <a href="#topic-linked-list"><img src=".github/assets/param_linked-list_9e9acce8.svg" alt="Linked List: 27" width="206" /></a>
+  <a href="#topic-dynamic-programming"><img src=".github/assets/param_dynamic-programming_9e9acce8.svg" alt="Dynamic Programming: 20" width="206" /></a>
+  <a href="#topic-math-number-theory"><img src=".github/assets/param_math-number-theory_9e9acce8.svg" alt="Math &amp; Number Theory: 19" width="206" /></a>
+  <a href="#topic-hashing"><img src=".github/assets/param_hashing_9e9acce8.svg" alt="Hashing: 14" width="206" /></a>
+  <a href="#topic-sliding-window"><img src=".github/assets/param_sliding-window_9e9acce8.svg" alt="Sliding Window: 11" width="206" /></a>
+  <a href="#topic-strings"><img src=".github/assets/param_strings_9e9acce8.svg" alt="Strings: 10" width="206" /></a>
+  <a href="#topic-arrays"><img src=".github/assets/param_arrays_9e9acce8.svg" alt="Arrays: 9" width="206" /></a>
+  <a href="#topic-recursion-backtracking"><img src=".github/assets/param_recursion-backtracking_9e9acce8.svg" alt="Recursion &amp; Backtracking: 9" width="206" /></a>
+  <a href="#topic-binary-search"><img src=".github/assets/param_binary-search_9e9acce8.svg" alt="Binary Search: 8" width="206" /></a>
+  <a href="#topic-two-pointers"><img src=".github/assets/param_two-pointers_9e9acce8.svg" alt="Two Pointers: 8" width="206" /></a>
+  <a href="#topic-heap-priority-queue"><img src=".github/assets/param_heap-priority-queue_9e9acce8.svg" alt="Heap / Priority Queue: 7" width="206" /></a>
+  <a href="#topic-prefix-sum"><img src=".github/assets/param_prefix-sum_9e9acce8.svg" alt="Prefix Sum: 7" width="206" /></a>
+  <a href="#topic-stack-queue"><img src=".github/assets/param_stack-queue_9e9acce8.svg" alt="Stack &amp; Queue: 6" width="206" /></a>
+  <a href="#topic-trees-graphs"><img src=".github/assets/param_trees-graphs_9e9acce8.svg" alt="Trees &amp; Graphs: 6" width="206" /></a>
+  <a href="#topic-matrix-2d-arrays"><img src=".github/assets/param_matrix-2d-arrays_9e9acce8.svg" alt="Matrix / 2D Arrays: 4" width="206" /></a>
+  <a href="#topic-sorting"><img src=".github/assets/param_sorting_9e9acce8.svg" alt="Sorting: 4" width="206" /></a>
+  <a href="#topic-bit-manipulation"><img src=".github/assets/param_bit-manipulation_9e9acce8.svg" alt="Bit Manipulation: 3" width="206" /></a>
+  <a href="#topic-fundamentals-design"><img src=".github/assets/param_fundamentals-design_9e9acce8.svg" alt="Fundamentals &amp; Design: 2" width="206" /></a>
 </p>
 
 ---
@@ -48,12 +48,12 @@
 ## 📊 Visual Portfolio Analytics
 
 <p align="center">
-  <img src=".github/assets/chart_platforms_70153d77.svg" alt="Platform Distribution Pie Chart" width="430" />
-  <img src=".github/assets/chart_difficulty_70153d77.svg" alt="Difficulty Breakdown Pie Chart" width="430" />
+  <img src=".github/assets/chart_platforms_9e9acce8.svg" alt="Platform Distribution Pie Chart" width="430" />
+  <img src=".github/assets/chart_difficulty_9e9acce8.svg" alt="Difficulty Breakdown Pie Chart" width="430" />
 </p>
 <p align="center">
-  <img src=".github/assets/chart_languages_70153d77.svg" alt="Language Distribution Pie Chart" width="430" />
-  <img src=".github/assets/chart_topics_70153d77.svg" alt="Programming Parameters Pie Chart" width="430" />
+  <img src=".github/assets/chart_languages_9e9acce8.svg" alt="Language Distribution Pie Chart" width="430" />
+  <img src=".github/assets/chart_topics_9e9acce8.svg" alt="Programming Parameters Pie Chart" width="430" />
 </p>
 
 ---
@@ -158,30 +158,29 @@
 </details>
 
 <details id="topic-math-number-theory">
-<summary><b>Math & Number Theory</b> — <code>20</code> solved <sub>(Primes, GCD, combinatorics & parity)</sub></summary>
+<summary><b>Math & Number Theory</b> — <code>19</code> solved <sub>(Primes, GCD, combinatorics & parity)</sub></summary>
 
 | # | Platform | Problem | Difficulty | Languages | Solution |
 | :---: | :---: | :--- | :---: | :---: | :--- |
 | 1 | **GeeksforGeeks** | [All Divisors of Number](https://www.geeksforgeeks.org/problems/all-divisors-of-a-number/1) | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/All%20Divisors%20of%20Number) |
 | 2 | **GeeksforGeeks** | [Factorial](https://www.geeksforgeeks.org/problems/factorial5739/1) | 🟢 Easy | `C` | [Code](Geeks%20For%20Geeks/Factorial) |
-| 3 | **GeeksforGeeks** | Odd or Even | 🟢 Easy | `C` | [Code](Geeks%20For%20Geeks/Odd%20or%20Even) |
-| 4 | **GeeksforGeeks** | [Prime Number](https://www.geeksforgeeks.org/problems/prime-number2314/1) | 🟢 Easy | `C` | [Code](Geeks%20For%20Geeks/Prime%20Number) |
-| 5 | **GeeksforGeeks** | [Sum Of Digits](https://www.geeksforgeeks.org/problems/sum-of-digits1742/1) | 🟢 Easy | `JavaScript` | [Code](Geeks%20For%20Geeks/Sum%20Of%20Digits) |
-| 6 | **GeeksforGeeks** | [Sum of Natural Numbers](https://www.geeksforgeeks.org/problems/reverse-coding2452/1) | 🟢 Easy | `C` | [Code](Geeks%20For%20Geeks/Sum%20of%20Natural%20Numbers) |
-| 7 | **LeetCode** | [Add Digits](https://leetcode.com/problems/add-digits/) | 🟢 Easy | `Java` | [Code](leetcode/258-add-digits) |
-| 8 | **LeetCode** | [Circle and Rectangle Overlapping](https://leetcode.com/problems/circle-and-rectangle-overlapping/) | 🟡 Medium | `Java` | [Code](leetcode/1501-circle-and-rectangle-overlapping) |
-| 9 | **LeetCode** | [Count Commas in Range](https://leetcode.com/problems/count-commas-in-range/) | 🟢 Easy | `Java` | [Code](leetcode/4245-count-commas-in-range) |
-| 10 | **LeetCode** | [Count Commas in Range II](https://leetcode.com/problems/count-commas-in-range-ii/) | 🟡 Medium | `Java` | [Code](leetcode/4248-count-commas-in-range-ii) |
-| 11 | **LeetCode** | [Count Primes](https://leetcode.com/problems/count-primes/) | 🟡 Medium | `Java` | [Code](leetcode/204-count-primes) |
-| 12 | **LeetCode** | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | 🟢 Easy | `Java` | [Code](leetcode/2520-count-the-digits-that-divide-a-number) |
-| 13 | **LeetCode** | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | 🟢 Easy | `Java` | [Code](leetcode/1295-find-numbers-with-even-number-of-digits) |
-| 14 | **LeetCode** | [Happy Number](https://leetcode.com/problems/happy-number/) | 🟢 Easy | `Java` | [Code](leetcode/202-happy-number) |
-| 15 | **LeetCode** | [Nim Game](https://leetcode.com/problems/nim-game/) | 🟢 Easy | `Java` | [Code](leetcode/292-nim-game) |
-| 16 | **LeetCode** | [Plus One](https://leetcode.com/problems/plus-one/) | 🟢 Easy | `C` | [Code](leetcode/66-plus-one) |
-| 17 | **LeetCode** | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | 🟡 Medium | `Java, JavaScript` | [Code](leetcode/7-reverse-integer) |
-| 18 | **LeetCode** | [Smallest Index With Digit Sum Equal to Index](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/) | 🟢 Easy | `Java` | [Code](leetcode/3869-smallest-index-with-digit-sum-equal-to-index) |
-| 19 | **LeetCode** | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | 🟢 Easy | `C++` | [Code](leetcode/3360-stone-removal-game) |
-| 20 | **LeetCode** | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | 🟢 Easy | `Java` | [Code](leetcode/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| 3 | **GeeksforGeeks** | [Prime Number](https://www.geeksforgeeks.org/problems/prime-number2314/1) | 🟢 Easy | `C` | [Code](Geeks%20For%20Geeks/Prime%20Number) |
+| 4 | **GeeksforGeeks** | [Sum Of Digits](https://www.geeksforgeeks.org/problems/sum-of-digits1742/1) | 🟢 Easy | `JavaScript` | [Code](Geeks%20For%20Geeks/Sum%20Of%20Digits) |
+| 5 | **GeeksforGeeks** | [Sum of Natural Numbers](https://www.geeksforgeeks.org/problems/reverse-coding2452/1) | 🟢 Easy | `C` | [Code](Geeks%20For%20Geeks/Sum%20of%20Natural%20Numbers) |
+| 6 | **LeetCode** | [Add Digits](https://leetcode.com/problems/add-digits/) | 🟢 Easy | `Java` | [Code](leetcode/258-add-digits) |
+| 7 | **LeetCode** | [Circle and Rectangle Overlapping](https://leetcode.com/problems/circle-and-rectangle-overlapping/) | 🟡 Medium | `Java` | [Code](leetcode/1501-circle-and-rectangle-overlapping) |
+| 8 | **LeetCode** | [Count Commas in Range](https://leetcode.com/problems/count-commas-in-range/) | 🟢 Easy | `Java` | [Code](leetcode/4245-count-commas-in-range) |
+| 9 | **LeetCode** | [Count Commas in Range II](https://leetcode.com/problems/count-commas-in-range-ii/) | 🟡 Medium | `Java` | [Code](leetcode/4248-count-commas-in-range-ii) |
+| 10 | **LeetCode** | [Count Primes](https://leetcode.com/problems/count-primes/) | 🟡 Medium | `Java` | [Code](leetcode/204-count-primes) |
+| 11 | **LeetCode** | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | 🟢 Easy | `Java` | [Code](leetcode/2520-count-the-digits-that-divide-a-number) |
+| 12 | **LeetCode** | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | 🟢 Easy | `Java` | [Code](leetcode/1295-find-numbers-with-even-number-of-digits) |
+| 13 | **LeetCode** | [Happy Number](https://leetcode.com/problems/happy-number/) | 🟢 Easy | `Java` | [Code](leetcode/202-happy-number) |
+| 14 | **LeetCode** | [Nim Game](https://leetcode.com/problems/nim-game/) | 🟢 Easy | `Java` | [Code](leetcode/292-nim-game) |
+| 15 | **LeetCode** | [Plus One](https://leetcode.com/problems/plus-one/) | 🟢 Easy | `C` | [Code](leetcode/66-plus-one) |
+| 16 | **LeetCode** | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | 🟡 Medium | `Java, JavaScript` | [Code](leetcode/7-reverse-integer) |
+| 17 | **LeetCode** | [Smallest Index With Digit Sum Equal to Index](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/) | 🟢 Easy | `Java` | [Code](leetcode/3869-smallest-index-with-digit-sum-equal-to-index) |
+| 18 | **LeetCode** | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | 🟢 Easy | `C++` | [Code](leetcode/3360-stone-removal-game) |
+| 19 | **LeetCode** | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | 🟢 Easy | `Java` | [Code](leetcode/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 
 </details>
 
@@ -393,12 +392,13 @@
 </details>
 
 <details id="topic-bit-manipulation">
-<summary><b>Bit Manipulation</b> — <code>2</code> solved <sub>(Bitwise masks, XOR & set bits)</sub></summary>
+<summary><b>Bit Manipulation</b> — <code>3</code> solved <sub>(Bitwise masks, XOR & set bits)</sub></summary>
 
 | # | Platform | Problem | Difficulty | Languages | Solution |
 | :---: | :---: | :--- | :---: | :---: | :--- |
 | 1 | **GeeksforGeeks** | [Count Set Bits](https://www.geeksforgeeks.org/problems/set-bits0143/1) | 🟢 Easy | `JavaScript` | [Code](Geeks%20For%20Geeks/Count%20Set%20Bits) |
-| 2 | **LeetCode** | [Set Mismatch](https://leetcode.com/problems/set-mismatch/) | 🟢 Easy | `Java` | [Code](leetcode/645-set-mismatch) |
+| 2 | **GeeksforGeeks** | Odd or Even | 🟢 Easy | `C` | [Code](Geeks%20For%20Geeks/Odd%20or%20Even) |
+| 3 | **LeetCode** | [Set Mismatch](https://leetcode.com/problems/set-mismatch/) | 🟢 Easy | `Java` | [Code](leetcode/645-set-mismatch) |
 
 </details>
 
@@ -583,7 +583,7 @@
 | 30 | [Next Greater Element](https://www.geeksforgeeks.org/problems/next-larger-element-1587115620/1) | Stack & Queue | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Next%20Greater%20Element) |
 | 31 | [Next Permutation](https://www.geeksforgeeks.org/problems/next-permutation5226/1) | Arrays | 🟡 Medium | `Java` | [Code](Geeks%20For%20Geeks/Next%20Permutation) |
 | 32 | [Nth Fibonacci Using Recursion](https://www.geeksforgeeks.org/problems/fibonacci-using-recursion/1) | Recursion & Backtracking | 🟢 Easy | `Python` | [Code](Geeks%20For%20Geeks/Nth%20Fibonacci%20Using%20Recursion) |
-| 33 | Odd or Even | Math & Number Theory | 🟢 Easy | `C` | [Code](Geeks%20For%20Geeks/Odd%20or%20Even) |
+| 33 | Odd or Even | Bit Manipulation | 🟢 Easy | `C` | [Code](Geeks%20For%20Geeks/Odd%20or%20Even) |
 | 34 | [Palindrome Array](https://www.geeksforgeeks.org/problems/perfect-arrays4645/1) | Arrays | 🟢 Easy | `C++` | [Code](Geeks%20For%20Geeks/Palindrome%20Array) |
 | 35 | [Palindrome Number](https://www.geeksforgeeks.org/problems/palindrome0746/1) | Strings | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Palindrome%20Number) |
 | 36 | [Permute Arrays for Sum Threshold](https://www.geeksforgeeks.org/problems/permutations-in-array1747/1) | Sorting | 🟢 Easy | `Java` | [Code](Geeks%20For%20Geeks/Permute%20Arrays%20for%20Sum%20Threshold) |

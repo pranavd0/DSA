@@ -1575,6 +1575,38 @@
         "Sorting",
         "Heap"
       ]
+    },
+    "all-divisors-of-a-number": {
+      "name": "All Divisors of Number",
+      "difficulty": "Easy",
+      "tags": [
+        "Mathematics",
+        "Factorization"
+      ]
+    },
+    "set-bits0143": {
+      "name": "Count Set Bits",
+      "difficulty": "Easy",
+      "tags": [
+        "Bit Magic"
+      ]
+    },
+    "odd-or-even": {
+      "name": "Odd or Even",
+      "difficulty": "Easy",
+      "tags": [
+        "Mathematics",
+        "Bit Magic"
+      ]
+    },
+    "ways-to-tile-a-floor5836": {
+      "name": "Ways To Tile A Floor",
+      "difficulty": "Medium",
+      "tags": [
+        "Fibonacci",
+        "Dynamic Programming",
+        "Recursion"
+      ]
     }
   }
 }
