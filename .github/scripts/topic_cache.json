@@ -1220,6 +1220,16 @@
         "Radix Sort",
         "Counting Sort"
       ]
+    },
+    "destination-city": {
+      "frontendId": "1436",
+      "title": "Destination City",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "String"
+      ]
     }
   },
   "gfg": {
