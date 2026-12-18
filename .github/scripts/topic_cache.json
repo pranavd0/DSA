@@ -1230,6 +1230,14 @@
         "Hash Table",
         "String"
       ]
+    },
+    "odd-even-linked-list": {
+      "frontendId": "328",
+      "title": "Odd Even Linked List",
+      "difficulty": "Medium",
+      "tags": [
+        "Linked List"
+      ]
     }
   },
   "gfg": {
