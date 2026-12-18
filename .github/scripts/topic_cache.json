@@ -1624,6 +1624,16 @@
       "tags": [
         "Heap"
       ]
+    },
+    "maximum-of-all-subarrays-of-size-k3101": {
+      "name": "K Sized Subarray Maximum",
+      "difficulty": "Medium",
+      "tags": [
+        "sliding-window",
+        "Arrays",
+        "Queue",
+        "Deque"
+      ]
     }
   }
 }
