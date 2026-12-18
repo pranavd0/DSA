@@ -1,0 +1,21 @@
+{
+  "problemTitle": "K Sized Subarray Maximum",
+  "problemUrl": "https://www.geeksforgeeks.org/problems/maximum-of-all-subarrays-of-size-k3101/1",
+  "platform": "GeeksforGeeks",
+  "difficulty": "Medium",
+  "language": "Java",
+  "runtime": "3.65 s",
+  "memoryUsage": "N/A",
+  "tags": [
+    "Flipkart",
+    "Amazon",
+    "Microsoft",
+    "Directi",
+    "Google",
+    "NPCI",
+    "sliding-window",
+    "Arrays"
+  ],
+  "submissionId": "apgsgc",
+  "submissionTimestamp": "2026-12-18T19:07:25.384Z"
+}
