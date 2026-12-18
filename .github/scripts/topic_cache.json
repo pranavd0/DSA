@@ -1607,6 +1607,13 @@
         "Dynamic Programming",
         "Recursion"
       ]
+    },
+    "minimum-cost-of-ropes-1587115620": {
+      "name": "Min Cost to Connect Ropes",
+      "difficulty": "Medium",
+      "tags": [
+        "Heap"
+      ]
     }
   }
 }

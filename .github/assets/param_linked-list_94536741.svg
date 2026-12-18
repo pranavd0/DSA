@@ -7,8 +7,8 @@
 
   <text x="16" y="57" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" font-weight="800">27</text>
   <text x="56" y="55" fill="#9ca3af" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="500">problems</text>
-  <text x="192" y="56" text-anchor="end" fill="#38bdf8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700">15.5%</text>
+  <text x="192" y="56" text-anchor="end" fill="#38bdf8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700">15.4%</text>
 
   <rect x="15" y="68" width="176" height="4" rx="2" fill="#1f2937"/>
-  <rect x="15" y="68" width="82" height="4" rx="2" fill="#38bdf8"/>
+  <rect x="15" y="68" width="81" height="4" rx="2" fill="#38bdf8"/>
 </svg>
