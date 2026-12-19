@@ -10,5 +10,5 @@
   <text x="192" y="56" text-anchor="end" fill="#fb7185" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700">5.6%</text>
 
   <rect x="15" y="68" width="176" height="4" rx="2" fill="#1f2937"/>
-  <rect x="15" y="68" width="30" height="4" rx="2" fill="#fb7185"/>
+  <rect x="15" y="68" width="29" height="4" rx="2" fill="#fb7185"/>
 </svg>

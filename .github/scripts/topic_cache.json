@@ -1238,6 +1238,15 @@
       "tags": [
         "Linked List"
       ]
+    },
+    "merge-strings-alternately": {
+      "frontendId": "1768",
+      "title": "Merge Strings Alternately",
+      "difficulty": "Easy",
+      "tags": [
+        "Two Pointers",
+        "String"
+      ]
     }
   },
   "gfg": {
